@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage
+CMAKE_SOURCE_DIR = /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage
+CMAKE_BINARY_DIR = /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -142,9 +142,9 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/CMakeFiles /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage/CMakeFiles /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -318,6 +318,54 @@ src/setCamera.s: src/setCamera.cpp.s
 src/setCamera.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/wallclimbpackage.dir/build.make CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.s
 .PHONY : src/setCamera.cpp.s
+
+src/setCamera2.o: src/setCamera2.cpp.o
+.PHONY : src/setCamera2.o
+
+# target to build an object file
+src/setCamera2.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/wallclimbpackage.dir/build.make CMakeFiles/wallclimbpackage.dir/src/setCamera2.cpp.o
+.PHONY : src/setCamera2.cpp.o
+
+src/setCamera2.i: src/setCamera2.cpp.i
+.PHONY : src/setCamera2.i
+
+# target to preprocess a source file
+src/setCamera2.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/wallclimbpackage.dir/build.make CMakeFiles/wallclimbpackage.dir/src/setCamera2.cpp.i
+.PHONY : src/setCamera2.cpp.i
+
+src/setCamera2.s: src/setCamera2.cpp.s
+.PHONY : src/setCamera2.s
+
+# target to generate assembly for a file
+src/setCamera2.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/wallclimbpackage.dir/build.make CMakeFiles/wallclimbpackage.dir/src/setCamera2.cpp.s
+.PHONY : src/setCamera2.cpp.s
+
+src/setCamera3.o: src/setCamera3.cpp.o
+.PHONY : src/setCamera3.o
+
+# target to build an object file
+src/setCamera3.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/wallclimbpackage.dir/build.make CMakeFiles/wallclimbpackage.dir/src/setCamera3.cpp.o
+.PHONY : src/setCamera3.cpp.o
+
+src/setCamera3.i: src/setCamera3.cpp.i
+.PHONY : src/setCamera3.i
+
+# target to preprocess a source file
+src/setCamera3.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/wallclimbpackage.dir/build.make CMakeFiles/wallclimbpackage.dir/src/setCamera3.cpp.i
+.PHONY : src/setCamera3.cpp.i
+
+src/setCamera3.s: src/setCamera3.cpp.s
+.PHONY : src/setCamera3.s
+
+# target to generate assembly for a file
+src/setCamera3.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/wallclimbpackage.dir/build.make CMakeFiles/wallclimbpackage.dir/src/setCamera3.cpp.s
+.PHONY : src/setCamera3.cpp.s
 
 src/setDriverSpeed.o: src/setDriverSpeed.cpp.o
 .PHONY : src/setDriverSpeed.o
@@ -516,6 +564,12 @@ help:
 	@echo "... src/setCamera.o"
 	@echo "... src/setCamera.i"
 	@echo "... src/setCamera.s"
+	@echo "... src/setCamera2.o"
+	@echo "... src/setCamera2.i"
+	@echo "... src/setCamera2.s"
+	@echo "... src/setCamera3.o"
+	@echo "... src/setCamera3.i"
+	@echo "... src/setCamera3.s"
 	@echo "... src/setDriverSpeed.o"
 	@echo "... src/setDriverSpeed.i"
 	@echo "... src/setDriverSpeed.s"

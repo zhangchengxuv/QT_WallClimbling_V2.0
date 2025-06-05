@@ -1,0 +1,49 @@
+[0.011s] Invoking command in '/home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage -- -j16 -l16
+[0.080s] [  7%] Automatic MOC and UIC for target wallclimbpackage
+[0.103s] [  7%] Built target wallclimbpackage_autogen
+[0.157s] Consolidate compiler generated dependencies of target wallclimbpackage
+[0.194s] [ 14%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setSpeedaData.cpp.o
+[4.515s] /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setSpeedaData.cpp:36:6: error: no declaration matches ‘void SpeedDataThread::speed_data1_cb(std_msgs::msg::Int32)’
+[4.515s]    36 | void SpeedDataThread::speed_data1_cb(const std_msgs::msg::Int32 speedmsg)
+[4.516s]       |      ^~~~~~~~~~~~~~~
+[4.516s] In file included from /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setSpeedaData.cpp:1:
+[4.516s] /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:270:10: note: candidate is: ‘void SpeedDataThread::speed_data1_cb(std_msgs::msg::Int32_<std::allocator<void> >::SharedPtr)’
+[4.516s]   270 |     void speed_data1_cb(const std_msgs::msg::Int32::SharedPtr speedmsg);
+[4.516s]       |          ^~~~~~~~~~~~~~
+[4.516s] /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:256:7: note: ‘class SpeedDataThread’ defined here
+[4.516s]   256 | class SpeedDataThread : public QThread
+[4.516s]       |       ^~~~~~~~~~~~~~~
+[4.516s] /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setSpeedaData.cpp:46:6: error: no declaration matches ‘void SpeedDataThread::speed_data2_cb(std_msgs::msg::Int32)’
+[4.516s]    46 | void SpeedDataThread::speed_data2_cb(const std_msgs::msg::Int32 speedmsg)
+[4.516s]       |      ^~~~~~~~~~~~~~~
+[4.517s] In file included from /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setSpeedaData.cpp:1:
+[4.517s] /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:271:10: note: candidate is: ‘void SpeedDataThread::speed_data2_cb(std_msgs::msg::Int32_<std::allocator<void> >::SharedPtr)’
+[4.517s]   271 |     void speed_data2_cb(const std_msgs::msg::Int32::SharedPtr speedmsg);
+[4.517s]       |          ^~~~~~~~~~~~~~
+[4.517s] /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:256:7: note: ‘class SpeedDataThread’ defined here
+[4.517s]   256 | class SpeedDataThread : public QThread
+[4.517s]       |       ^~~~~~~~~~~~~~~
+[4.517s] /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setSpeedaData.cpp:57:6: error: no declaration matches ‘void SpeedDataThread::speed_data3_cb(std_msgs::msg::Int32)’
+[4.517s]    57 | void SpeedDataThread::speed_data3_cb(const std_msgs::msg::Int32 speedmsg)
+[4.517s]       |      ^~~~~~~~~~~~~~~
+[4.518s] In file included from /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setSpeedaData.cpp:1:
+[4.518s] /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:272:10: note: candidate is: ‘void SpeedDataThread::speed_data3_cb(std_msgs::msg::Int32_<std::allocator<void> >::SharedPtr)’
+[4.518s]   272 |     void speed_data3_cb(const std_msgs::msg::Int32::SharedPtr speedmsg);
+[4.518s]       |          ^~~~~~~~~~~~~~
+[4.518s] /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:256:7: note: ‘class SpeedDataThread’ defined here
+[4.518s]   256 | class SpeedDataThread : public QThread
+[4.518s]       |       ^~~~~~~~~~~~~~~
+[4.518s] /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setSpeedaData.cpp:68:6: error: no declaration matches ‘void SpeedDataThread::speed_data4_cb(std_msgs::msg::Int32)’
+[4.518s]    68 | void SpeedDataThread::speed_data4_cb(const std_msgs::msg::Int32 speedmsg)
+[4.518s]       |      ^~~~~~~~~~~~~~~
+[4.519s] In file included from /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setSpeedaData.cpp:1:
+[4.519s] /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:273:10: note: candidate is: ‘void SpeedDataThread::speed_data4_cb(std_msgs::msg::Int32_<std::allocator<void> >::SharedPtr)’
+[4.519s]   273 |     void speed_data4_cb(const std_msgs::msg::Int32::SharedPtr speedmsg);
+[4.519s]       |          ^~~~~~~~~~~~~~
+[4.519s] /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:256:7: note: ‘class SpeedDataThread’ defined here
+[4.519s]   256 | class SpeedDataThread : public QThread
+[4.519s]       |       ^~~~~~~~~~~~~~~
+[7.111s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:216：CMakeFiles/wallclimbpackage.dir/src/setSpeedaData.cpp.o] 错误 1
+[7.112s] gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+[7.112s] gmake: *** [Makefile:146：all] 错误 2
+[7.118s] Invoked command in '/home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage -- -j16 -l16

@@ -2,7 +2,7 @@
 
 void TemDataThread::run()
 {
-    int turespeed1 = 28; // 初始值
+    int tem = 28; // 初始值
     const int maxChange = 1; // 最大变化值
 
     // 初始化随机数生成器
@@ -16,11 +16,11 @@ void TemDataThread::run()
         sleep(5);
         // 随机决定是加还是减
         if (rand() % 2 == 0) {
-            turespeed1 += change; // 加上随机数
+            tem += change; // 加上随机数
         } else {
-            turespeed1 -= change; // 减去随机数
+            tem -= change; // 减去随机数
         }
-        emit tem_emit(turespeed1);
+        emit tem_emit(tem);
 
     }
 

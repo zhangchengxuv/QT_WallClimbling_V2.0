@@ -1,0 +1,29 @@
+[0.007s] Invoking command in '/home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12
+[0.044s] [  6%] Automatic MOC and UIC for target wallclimbpackage
+[0.058s] AutoUic: /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.ui: Warning: The name 'layoutWidget' (QWidget) is already in use, defaulting to 'layoutWidget1'.
+[0.058s] /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.ui: Warning: The name 'layoutWidget' (QWidget) is already in use, defaulting to 'layoutWidget2'.
+[0.058s] /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.ui: Warning: The name 'layoutWidget' (QWidget) is already in use, defaulting to 'layoutWidget3'.
+[0.431s] [  6%] Built target wallclimbpackage_autogen
+[0.504s] [ 13%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/main.cpp.o
+[0.505s] [ 20%] Building CXX object CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o
+[0.510s] [ 26%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[0.513s] [ 33%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o
+[0.521s] [ 40%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o
+[0.523s] [ 46%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.o
+[0.525s] [ 53%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o
+[0.535s] [ 60%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o
+[0.551s] [ 66%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setCamera2.cpp.o
+[0.554s] [ 73%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWeighData.cpp.o
+[0.557s] [ 80%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setCamera3.cpp.o
+[0.562s] [ 86%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setSpeedaData.cpp.o
+[8.154s] /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: In member function ‘void MainWindow::display_camera3(cv::Mat)’:
+[8.154s] /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:331:9: error: ‘class Ui::MainWindow’ has no member named ‘camera3Label’; did you mean ‘camera1Label’?
+[8.154s]   331 |     ui->camera3Label->setPixmap(QPixmap::fromImage(qimg3));
+[8.154s]       |         ^~~~~~~~~~~~
+[8.154s]       |         camera1Label
+[10.142s] [ 93%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/settem.cpp.o
+[10.668s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:104：CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o] 错误 1
+[10.668s] gmake[2]: *** 正在等待未完成的任务....
+[17.293s] gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+[17.293s] gmake: *** [Makefile:146：all] 错误 2
+[17.294s] Invoked command in '/home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12

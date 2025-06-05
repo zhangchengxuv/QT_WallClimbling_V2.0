@@ -38,6 +38,8 @@ add_executable(wallclimbpackage
     src/setArmVoltage.cpp
     src/setImuData.cpp
     src/setCamera.cpp
+    src/setCamera2.cpp
+    src/setCamera3.cpp
     src/setWeighData.cpp
     src/setSpeedaData.cpp
     src/settem.cpp

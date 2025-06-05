@@ -23,7 +23,7 @@ QT_WARNING_PUSH
 QT_WARNING_DISABLE_DEPRECATED
 struct qt_meta_stringdata_MainWindow_t {
     QByteArrayData data[44];
-    char stringdata0[689];
+    char stringdata0[680];
 };
 #define QT_MOC_LITERAL(idx, ofs, len) \
     Q_STATIC_BYTE_ARRAY_DATA_HEADER_INITIALIZER_WITH_OFFSET(len, \
@@ -38,63 +38,62 @@ QT_MOC_LITERAL(2, 39, 0), // ""
 QT_MOC_LITERAL(3, 40, 5), // "value"
 QT_MOC_LITERAL(4, 46, 24), // "on_twistKeyboard_clicked"
 QT_MOC_LITERAL(5, 71, 32), // "on_horizontalSlider_valueChanged"
-QT_MOC_LITERAL(6, 104, 24), // "on_armAngle_valueChanged"
-QT_MOC_LITERAL(7, 129, 20), // "on_clockwise_clicked"
-QT_MOC_LITERAL(8, 150, 22), // "on_c_clockwise_clicked"
-QT_MOC_LITERAL(9, 173, 23), // "on_formerButton_clicked"
-QT_MOC_LITERAL(10, 197, 22), // "on_rightButton_clicked"
-QT_MOC_LITERAL(11, 220, 21), // "on_backButton_clicked"
-QT_MOC_LITERAL(12, 242, 21), // "on_leftButton_clicked"
-QT_MOC_LITERAL(13, 264, 11), // "display_imu"
-QT_MOC_LITERAL(14, 276, 5), // "dis_r"
-QT_MOC_LITERAL(15, 282, 5), // "dis_p"
-QT_MOC_LITERAL(16, 288, 5), // "dis_y"
-QT_MOC_LITERAL(17, 294, 14), // "displayrt1data"
-QT_MOC_LITERAL(18, 309, 10), // "turespeed1"
-QT_MOC_LITERAL(19, 320, 14), // "displayrt2data"
-QT_MOC_LITERAL(20, 335, 10), // "turespeed2"
-QT_MOC_LITERAL(21, 346, 14), // "displayrt3data"
-QT_MOC_LITERAL(22, 361, 10), // "turespeed3"
-QT_MOC_LITERAL(23, 372, 14), // "displayrt4data"
-QT_MOC_LITERAL(24, 387, 10), // "turespeed4"
-QT_MOC_LITERAL(25, 398, 15), // "display_camera1"
-QT_MOC_LITERAL(26, 414, 7), // "cv::Mat"
-QT_MOC_LITERAL(27, 422, 4), // "img1"
-QT_MOC_LITERAL(28, 427, 15), // "display_camera2"
-QT_MOC_LITERAL(29, 443, 14), // "display_weigh1"
-QT_MOC_LITERAL(30, 458, 6), // "dis_w1"
-QT_MOC_LITERAL(31, 465, 14), // "display_weigh2"
-QT_MOC_LITERAL(32, 480, 6), // "dis_w2"
-QT_MOC_LITERAL(33, 487, 11), // "display_tem"
-QT_MOC_LITERAL(34, 499, 3), // "tem"
-QT_MOC_LITERAL(35, 503, 21), // "on_pushButton_clicked"
-QT_MOC_LITERAL(36, 525, 23), // "on_pushButton_2_toggled"
-QT_MOC_LITERAL(37, 549, 7), // "checked"
-QT_MOC_LITERAL(38, 557, 21), // "on_downButton_clicked"
-QT_MOC_LITERAL(39, 579, 21), // "on_stopButton_clicked"
-QT_MOC_LITERAL(40, 601, 27), // "on_levelCalibration_toggled"
-QT_MOC_LITERAL(41, 629, 20), // "on_removeBu1_clicked"
-QT_MOC_LITERAL(42, 650, 20), // "on_removeBu2_clicked"
-QT_MOC_LITERAL(43, 671, 17) // "on_stopBu_clicked"
+QT_MOC_LITERAL(6, 104, 20), // "on_clockwise_clicked"
+QT_MOC_LITERAL(7, 125, 22), // "on_c_clockwise_clicked"
+QT_MOC_LITERAL(8, 148, 23), // "on_formerButton_clicked"
+QT_MOC_LITERAL(9, 172, 22), // "on_rightButton_clicked"
+QT_MOC_LITERAL(10, 195, 21), // "on_backButton_clicked"
+QT_MOC_LITERAL(11, 217, 21), // "on_leftButton_clicked"
+QT_MOC_LITERAL(12, 239, 11), // "display_imu"
+QT_MOC_LITERAL(13, 251, 5), // "dis_r"
+QT_MOC_LITERAL(14, 257, 5), // "dis_p"
+QT_MOC_LITERAL(15, 263, 5), // "dis_y"
+QT_MOC_LITERAL(16, 269, 14), // "displayrt1data"
+QT_MOC_LITERAL(17, 284, 10), // "turespeed1"
+QT_MOC_LITERAL(18, 295, 14), // "displayrt2data"
+QT_MOC_LITERAL(19, 310, 10), // "turespeed2"
+QT_MOC_LITERAL(20, 321, 14), // "displayrt3data"
+QT_MOC_LITERAL(21, 336, 10), // "turespeed3"
+QT_MOC_LITERAL(22, 347, 14), // "displayrt4data"
+QT_MOC_LITERAL(23, 362, 10), // "turespeed4"
+QT_MOC_LITERAL(24, 373, 15), // "display_camera1"
+QT_MOC_LITERAL(25, 389, 7), // "cv::Mat"
+QT_MOC_LITERAL(26, 397, 4), // "img1"
+QT_MOC_LITERAL(27, 402, 15), // "display_camera2"
+QT_MOC_LITERAL(28, 418, 15), // "display_camera3"
+QT_MOC_LITERAL(29, 434, 14), // "display_weigh1"
+QT_MOC_LITERAL(30, 449, 6), // "dis_w1"
+QT_MOC_LITERAL(31, 456, 14), // "display_weigh2"
+QT_MOC_LITERAL(32, 471, 6), // "dis_w2"
+QT_MOC_LITERAL(33, 478, 11), // "display_tem"
+QT_MOC_LITERAL(34, 490, 3), // "tem"
+QT_MOC_LITERAL(35, 494, 21), // "on_pushButton_clicked"
+QT_MOC_LITERAL(36, 516, 23), // "on_pushButton_2_toggled"
+QT_MOC_LITERAL(37, 540, 7), // "checked"
+QT_MOC_LITERAL(38, 548, 21), // "on_downButton_clicked"
+QT_MOC_LITERAL(39, 570, 21), // "on_stopButton_clicked"
+QT_MOC_LITERAL(40, 592, 27), // "on_levelCalibration_toggled"
+QT_MOC_LITERAL(41, 620, 20), // "on_removeBu1_clicked"
+QT_MOC_LITERAL(42, 641, 20), // "on_removeBu2_clicked"
+QT_MOC_LITERAL(43, 662, 17) // "on_stopBu_clicked"
 
     },
     "MainWindow\0on_speedSlider_valueChanged\0"
     "\0value\0on_twistKeyboard_clicked\0"
     "on_horizontalSlider_valueChanged\0"
-    "on_armAngle_valueChanged\0on_clockwise_clicked\0"
-    "on_c_clockwise_clicked\0on_formerButton_clicked\0"
-    "on_rightButton_clicked\0on_backButton_clicked\0"
-    "on_leftButton_clicked\0display_imu\0"
-    "dis_r\0dis_p\0dis_y\0displayrt1data\0"
-    "turespeed1\0displayrt2data\0turespeed2\0"
-    "displayrt3data\0turespeed3\0displayrt4data\0"
-    "turespeed4\0display_camera1\0cv::Mat\0"
-    "img1\0display_camera2\0display_weigh1\0"
-    "dis_w1\0display_weigh2\0dis_w2\0display_tem\0"
-    "tem\0on_pushButton_clicked\0"
-    "on_pushButton_2_toggled\0checked\0"
-    "on_downButton_clicked\0on_stopButton_clicked\0"
-    "on_levelCalibration_toggled\0"
+    "on_clockwise_clicked\0on_c_clockwise_clicked\0"
+    "on_formerButton_clicked\0on_rightButton_clicked\0"
+    "on_backButton_clicked\0on_leftButton_clicked\0"
+    "display_imu\0dis_r\0dis_p\0dis_y\0"
+    "displayrt1data\0turespeed1\0displayrt2data\0"
+    "turespeed2\0displayrt3data\0turespeed3\0"
+    "displayrt4data\0turespeed4\0display_camera1\0"
+    "cv::Mat\0img1\0display_camera2\0"
+    "display_camera3\0display_weigh1\0dis_w1\0"
+    "display_weigh2\0dis_w2\0display_tem\0tem\0"
+    "on_pushButton_clicked\0on_pushButton_2_toggled\0"
+    "checked\0on_downButton_clicked\0"
+    "on_stopButton_clicked\0on_levelCalibration_toggled\0"
     "on_removeBu1_clicked\0on_removeBu2_clicked\0"
     "on_stopBu_clicked"
 };
@@ -117,19 +116,19 @@ static const uint qt_meta_data_MainWindow[] = {
        1,    1,  154,    2, 0x08 /* Private */,
        4,    0,  157,    2, 0x08 /* Private */,
        5,    1,  158,    2, 0x08 /* Private */,
-       6,    1,  161,    2, 0x08 /* Private */,
-       7,    0,  164,    2, 0x08 /* Private */,
-       8,    0,  165,    2, 0x08 /* Private */,
-       9,    0,  166,    2, 0x08 /* Private */,
-      10,    0,  167,    2, 0x08 /* Private */,
-      11,    0,  168,    2, 0x08 /* Private */,
-      12,    0,  169,    2, 0x08 /* Private */,
-      13,    3,  170,    2, 0x08 /* Private */,
-      17,    1,  177,    2, 0x08 /* Private */,
-      19,    1,  180,    2, 0x08 /* Private */,
-      21,    1,  183,    2, 0x08 /* Private */,
-      23,    1,  186,    2, 0x08 /* Private */,
-      25,    1,  189,    2, 0x08 /* Private */,
+       6,    0,  161,    2, 0x08 /* Private */,
+       7,    0,  162,    2, 0x08 /* Private */,
+       8,    0,  163,    2, 0x08 /* Private */,
+       9,    0,  164,    2, 0x08 /* Private */,
+      10,    0,  165,    2, 0x08 /* Private */,
+      11,    0,  166,    2, 0x08 /* Private */,
+      12,    3,  167,    2, 0x08 /* Private */,
+      16,    1,  174,    2, 0x08 /* Private */,
+      18,    1,  177,    2, 0x08 /* Private */,
+      20,    1,  180,    2, 0x08 /* Private */,
+      22,    1,  183,    2, 0x08 /* Private */,
+      24,    1,  186,    2, 0x08 /* Private */,
+      27,    1,  189,    2, 0x08 /* Private */,
       28,    1,  192,    2, 0x08 /* Private */,
       29,    1,  195,    2, 0x08 /* Private */,
       31,    1,  198,    2, 0x08 /* Private */,
@@ -147,20 +146,20 @@ static const uint qt_meta_data_MainWindow[] = {
     QMetaType::Void, QMetaType::Int,    3,
     QMetaType::Void,
     QMetaType::Void, QMetaType::Int,    3,
-    QMetaType::Void, QMetaType::Int,    3,
     QMetaType::Void,
     QMetaType::Void,
     QMetaType::Void,
     QMetaType::Void,
     QMetaType::Void,
     QMetaType::Void,
-    QMetaType::Void, QMetaType::Double, QMetaType::Double, QMetaType::Double,   14,   15,   16,
-    QMetaType::Void, QMetaType::Float,   18,
-    QMetaType::Void, QMetaType::Float,   20,
-    QMetaType::Void, QMetaType::Float,   22,
-    QMetaType::Void, QMetaType::Float,   24,
-    QMetaType::Void, 0x80000000 | 26,   27,
-    QMetaType::Void, 0x80000000 | 26,   27,
+    QMetaType::Void, QMetaType::Double, QMetaType::Double, QMetaType::Double,   13,   14,   15,
+    QMetaType::Void, QMetaType::Float,   17,
+    QMetaType::Void, QMetaType::Float,   19,
+    QMetaType::Void, QMetaType::Float,   21,
+    QMetaType::Void, QMetaType::Float,   23,
+    QMetaType::Void, 0x80000000 | 25,   26,
+    QMetaType::Void, 0x80000000 | 25,   26,
+    QMetaType::Void, 0x80000000 | 25,   26,
     QMetaType::Void, QMetaType::Float,   30,
     QMetaType::Void, QMetaType::Float,   32,
     QMetaType::Void, QMetaType::Int,   34,
@@ -185,20 +184,20 @@ void MainWindow::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, 
         case 0: _t->on_speedSlider_valueChanged((*reinterpret_cast< int(*)>(_a[1]))); break;
         case 1: _t->on_twistKeyboard_clicked(); break;
         case 2: _t->on_horizontalSlider_valueChanged((*reinterpret_cast< int(*)>(_a[1]))); break;
-        case 3: _t->on_armAngle_valueChanged((*reinterpret_cast< int(*)>(_a[1]))); break;
-        case 4: _t->on_clockwise_clicked(); break;
-        case 5: _t->on_c_clockwise_clicked(); break;
-        case 6: _t->on_formerButton_clicked(); break;
-        case 7: _t->on_rightButton_clicked(); break;
-        case 8: _t->on_backButton_clicked(); break;
-        case 9: _t->on_leftButton_clicked(); break;
-        case 10: _t->display_imu((*reinterpret_cast< double(*)>(_a[1])),(*reinterpret_cast< double(*)>(_a[2])),(*reinterpret_cast< double(*)>(_a[3]))); break;
-        case 11: _t->displayrt1data((*reinterpret_cast< float(*)>(_a[1]))); break;
-        case 12: _t->displayrt2data((*reinterpret_cast< float(*)>(_a[1]))); break;
-        case 13: _t->displayrt3data((*reinterpret_cast< float(*)>(_a[1]))); break;
-        case 14: _t->displayrt4data((*reinterpret_cast< float(*)>(_a[1]))); break;
-        case 15: _t->display_camera1((*reinterpret_cast< cv::Mat(*)>(_a[1]))); break;
-        case 16: _t->display_camera2((*reinterpret_cast< cv::Mat(*)>(_a[1]))); break;
+        case 3: _t->on_clockwise_clicked(); break;
+        case 4: _t->on_c_clockwise_clicked(); break;
+        case 5: _t->on_formerButton_clicked(); break;
+        case 6: _t->on_rightButton_clicked(); break;
+        case 7: _t->on_backButton_clicked(); break;
+        case 8: _t->on_leftButton_clicked(); break;
+        case 9: _t->display_imu((*reinterpret_cast< double(*)>(_a[1])),(*reinterpret_cast< double(*)>(_a[2])),(*reinterpret_cast< double(*)>(_a[3]))); break;
+        case 10: _t->displayrt1data((*reinterpret_cast< float(*)>(_a[1]))); break;
+        case 11: _t->displayrt2data((*reinterpret_cast< float(*)>(_a[1]))); break;
+        case 12: _t->displayrt3data((*reinterpret_cast< float(*)>(_a[1]))); break;
+        case 13: _t->displayrt4data((*reinterpret_cast< float(*)>(_a[1]))); break;
+        case 14: _t->display_camera1((*reinterpret_cast< cv::Mat(*)>(_a[1]))); break;
+        case 15: _t->display_camera2((*reinterpret_cast< cv::Mat(*)>(_a[1]))); break;
+        case 16: _t->display_camera3((*reinterpret_cast< cv::Mat(*)>(_a[1]))); break;
         case 17: _t->display_weigh1((*reinterpret_cast< float(*)>(_a[1]))); break;
         case 18: _t->display_weigh2((*reinterpret_cast< float(*)>(_a[1]))); break;
         case 19: _t->display_tem((*reinterpret_cast< int(*)>(_a[1]))); break;
@@ -878,8 +877,8 @@ void WeighDataThread::weigh2_emit(float _t1)
     QMetaObject::activate(this, &staticMetaObject, 1, _a);
 }
 struct qt_meta_stringdata_Camera1DataThread_t {
-    QByteArrayData data[5];
-    char stringdata0[51];
+    QByteArrayData data[4];
+    char stringdata0[39];
 };
 #define QT_MOC_LITERAL(idx, ofs, len) \
     Q_STATIC_BYTE_ARRAY_DATA_HEADER_INITIALIZER_WITH_OFFSET(len, \
@@ -891,12 +890,10 @@ static const qt_meta_stringdata_Camera1DataThread_t qt_meta_stringdata_Camera1Da
 QT_MOC_LITERAL(0, 0, 17), // "Camera1DataThread"
 QT_MOC_LITERAL(1, 18, 11), // "image_1Emit"
 QT_MOC_LITERAL(2, 30, 0), // ""
-QT_MOC_LITERAL(3, 31, 7), // "cv::Mat"
-QT_MOC_LITERAL(4, 39, 11) // "image_2Emit"
+QT_MOC_LITERAL(3, 31, 7) // "cv::Mat"
 
     },
-    "Camera1DataThread\0image_1Emit\0\0cv::Mat\0"
-    "image_2Emit"
+    "Camera1DataThread\0image_1Emit\0\0cv::Mat"
 };
 #undef QT_MOC_LITERAL
 
@@ -906,19 +903,17 @@ static const uint qt_meta_data_Camera1DataThread[] = {
        8,       // revision
        0,       // classname
        0,    0, // classinfo
-       2,   14, // methods
+       1,   14, // methods
        0,    0, // properties
        0,    0, // enums/sets
        0,    0, // constructors
        0,       // flags
-       2,       // signalCount
+       1,       // signalCount
 
  // signals: name, argc, parameters, tag, flags
-       1,    1,   24,    2, 0x06 /* Public */,
-       4,    1,   27,    2, 0x06 /* Public */,
+       1,    1,   19,    2, 0x06 /* Public */,
 
  // signals: parameters
-    QMetaType::Void, 0x80000000 | 3,    2,
     QMetaType::Void, 0x80000000 | 3,    2,
 
        0        // eod
@@ -931,7 +926,6 @@ void Camera1DataThread::qt_static_metacall(QObject *_o, QMetaObject::Call _c, in
         (void)_t;
         switch (_id) {
         case 0: _t->image_1Emit((*reinterpret_cast< cv::Mat(*)>(_a[1]))); break;
-        case 1: _t->image_2Emit((*reinterpret_cast< cv::Mat(*)>(_a[1]))); break;
         default: ;
         }
     } else if (_c == QMetaObject::IndexOfMethod) {
@@ -940,13 +934,6 @@ void Camera1DataThread::qt_static_metacall(QObject *_o, QMetaObject::Call _c, in
             using _t = void (Camera1DataThread::*)(cv::Mat );
             if (*reinterpret_cast<_t *>(_a[1]) == static_cast<_t>(&Camera1DataThread::image_1Emit)) {
                 *result = 0;
-                return;
-            }
-        }
-        {
-            using _t = void (Camera1DataThread::*)(cv::Mat );
-            if (*reinterpret_cast<_t *>(_a[1]) == static_cast<_t>(&Camera1DataThread::image_2Emit)) {
-                *result = 1;
                 return;
             }
         }
@@ -982,13 +969,13 @@ int Camera1DataThread::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 2)
+        if (_id < 1)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 2;
+        _id -= 1;
     } else if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 2)
+        if (_id < 1)
             *reinterpret_cast<int*>(_a[0]) = -1;
-        _id -= 2;
+        _id -= 1;
     }
     return _id;
 }
@@ -999,12 +986,225 @@ void Camera1DataThread::image_1Emit(cv::Mat _t1)
     void *_a[] = { nullptr, const_cast<void*>(reinterpret_cast<const void*>(std::addressof(_t1))) };
     QMetaObject::activate(this, &staticMetaObject, 0, _a);
 }
+struct qt_meta_stringdata_Camera2DataThread_t {
+    QByteArrayData data[4];
+    char stringdata0[39];
+};
+#define QT_MOC_LITERAL(idx, ofs, len) \
+    Q_STATIC_BYTE_ARRAY_DATA_HEADER_INITIALIZER_WITH_OFFSET(len, \
+    qptrdiff(offsetof(qt_meta_stringdata_Camera2DataThread_t, stringdata0) + ofs \
+        - idx * sizeof(QByteArrayData)) \
+    )
+static const qt_meta_stringdata_Camera2DataThread_t qt_meta_stringdata_Camera2DataThread = {
+    {
+QT_MOC_LITERAL(0, 0, 17), // "Camera2DataThread"
+QT_MOC_LITERAL(1, 18, 11), // "image_2Emit"
+QT_MOC_LITERAL(2, 30, 0), // ""
+QT_MOC_LITERAL(3, 31, 7) // "cv::Mat"
 
-// SIGNAL 1
-void Camera1DataThread::image_2Emit(cv::Mat _t1)
+    },
+    "Camera2DataThread\0image_2Emit\0\0cv::Mat"
+};
+#undef QT_MOC_LITERAL
+
+static const uint qt_meta_data_Camera2DataThread[] = {
+
+ // content:
+       8,       // revision
+       0,       // classname
+       0,    0, // classinfo
+       1,   14, // methods
+       0,    0, // properties
+       0,    0, // enums/sets
+       0,    0, // constructors
+       0,       // flags
+       1,       // signalCount
+
+ // signals: name, argc, parameters, tag, flags
+       1,    1,   19,    2, 0x06 /* Public */,
+
+ // signals: parameters
+    QMetaType::Void, 0x80000000 | 3,    2,
+
+       0        // eod
+};
+
+void Camera2DataThread::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void **_a)
+{
+    if (_c == QMetaObject::InvokeMetaMethod) {
+        auto *_t = static_cast<Camera2DataThread *>(_o);
+        (void)_t;
+        switch (_id) {
+        case 0: _t->image_2Emit((*reinterpret_cast< cv::Mat(*)>(_a[1]))); break;
+        default: ;
+        }
+    } else if (_c == QMetaObject::IndexOfMethod) {
+        int *result = reinterpret_cast<int *>(_a[0]);
+        {
+            using _t = void (Camera2DataThread::*)(cv::Mat );
+            if (*reinterpret_cast<_t *>(_a[1]) == static_cast<_t>(&Camera2DataThread::image_2Emit)) {
+                *result = 0;
+                return;
+            }
+        }
+    }
+}
+
+QT_INIT_METAOBJECT const QMetaObject Camera2DataThread::staticMetaObject = { {
+    QMetaObject::SuperData::link<QThread::staticMetaObject>(),
+    qt_meta_stringdata_Camera2DataThread.data,
+    qt_meta_data_Camera2DataThread,
+    qt_static_metacall,
+    nullptr,
+    nullptr
+} };
+
+
+const QMetaObject *Camera2DataThread::metaObject() const
+{
+    return QObject::d_ptr->metaObject ? QObject::d_ptr->dynamicMetaObject() : &staticMetaObject;
+}
+
+void *Camera2DataThread::qt_metacast(const char *_clname)
+{
+    if (!_clname) return nullptr;
+    if (!strcmp(_clname, qt_meta_stringdata_Camera2DataThread.stringdata0))
+        return static_cast<void*>(this);
+    return QThread::qt_metacast(_clname);
+}
+
+int Camera2DataThread::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
+{
+    _id = QThread::qt_metacall(_c, _id, _a);
+    if (_id < 0)
+        return _id;
+    if (_c == QMetaObject::InvokeMetaMethod) {
+        if (_id < 1)
+            qt_static_metacall(this, _c, _id, _a);
+        _id -= 1;
+    } else if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
+        if (_id < 1)
+            *reinterpret_cast<int*>(_a[0]) = -1;
+        _id -= 1;
+    }
+    return _id;
+}
+
+// SIGNAL 0
+void Camera2DataThread::image_2Emit(cv::Mat _t1)
 {
     void *_a[] = { nullptr, const_cast<void*>(reinterpret_cast<const void*>(std::addressof(_t1))) };
-    QMetaObject::activate(this, &staticMetaObject, 1, _a);
+    QMetaObject::activate(this, &staticMetaObject, 0, _a);
+}
+struct qt_meta_stringdata_Camera3DataThread_t {
+    QByteArrayData data[4];
+    char stringdata0[39];
+};
+#define QT_MOC_LITERAL(idx, ofs, len) \
+    Q_STATIC_BYTE_ARRAY_DATA_HEADER_INITIALIZER_WITH_OFFSET(len, \
+    qptrdiff(offsetof(qt_meta_stringdata_Camera3DataThread_t, stringdata0) + ofs \
+        - idx * sizeof(QByteArrayData)) \
+    )
+static const qt_meta_stringdata_Camera3DataThread_t qt_meta_stringdata_Camera3DataThread = {
+    {
+QT_MOC_LITERAL(0, 0, 17), // "Camera3DataThread"
+QT_MOC_LITERAL(1, 18, 11), // "image_3Emit"
+QT_MOC_LITERAL(2, 30, 0), // ""
+QT_MOC_LITERAL(3, 31, 7) // "cv::Mat"
+
+    },
+    "Camera3DataThread\0image_3Emit\0\0cv::Mat"
+};
+#undef QT_MOC_LITERAL
+
+static const uint qt_meta_data_Camera3DataThread[] = {
+
+ // content:
+       8,       // revision
+       0,       // classname
+       0,    0, // classinfo
+       1,   14, // methods
+       0,    0, // properties
+       0,    0, // enums/sets
+       0,    0, // constructors
+       0,       // flags
+       1,       // signalCount
+
+ // signals: name, argc, parameters, tag, flags
+       1,    1,   19,    2, 0x06 /* Public */,
+
+ // signals: parameters
+    QMetaType::Void, 0x80000000 | 3,    2,
+
+       0        // eod
+};
+
+void Camera3DataThread::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void **_a)
+{
+    if (_c == QMetaObject::InvokeMetaMethod) {
+        auto *_t = static_cast<Camera3DataThread *>(_o);
+        (void)_t;
+        switch (_id) {
+        case 0: _t->image_3Emit((*reinterpret_cast< cv::Mat(*)>(_a[1]))); break;
+        default: ;
+        }
+    } else if (_c == QMetaObject::IndexOfMethod) {
+        int *result = reinterpret_cast<int *>(_a[0]);
+        {
+            using _t = void (Camera3DataThread::*)(cv::Mat );
+            if (*reinterpret_cast<_t *>(_a[1]) == static_cast<_t>(&Camera3DataThread::image_3Emit)) {
+                *result = 0;
+                return;
+            }
+        }
+    }
+}
+
+QT_INIT_METAOBJECT const QMetaObject Camera3DataThread::staticMetaObject = { {
+    QMetaObject::SuperData::link<QThread::staticMetaObject>(),
+    qt_meta_stringdata_Camera3DataThread.data,
+    qt_meta_data_Camera3DataThread,
+    qt_static_metacall,
+    nullptr,
+    nullptr
+} };
+
+
+const QMetaObject *Camera3DataThread::metaObject() const
+{
+    return QObject::d_ptr->metaObject ? QObject::d_ptr->dynamicMetaObject() : &staticMetaObject;
+}
+
+void *Camera3DataThread::qt_metacast(const char *_clname)
+{
+    if (!_clname) return nullptr;
+    if (!strcmp(_clname, qt_meta_stringdata_Camera3DataThread.stringdata0))
+        return static_cast<void*>(this);
+    return QThread::qt_metacast(_clname);
+}
+
+int Camera3DataThread::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
+{
+    _id = QThread::qt_metacall(_c, _id, _a);
+    if (_id < 0)
+        return _id;
+    if (_c == QMetaObject::InvokeMetaMethod) {
+        if (_id < 1)
+            qt_static_metacall(this, _c, _id, _a);
+        _id -= 1;
+    } else if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
+        if (_id < 1)
+            *reinterpret_cast<int*>(_a[0]) = -1;
+        _id -= 1;
+    }
+    return _id;
+}
+
+// SIGNAL 0
+void Camera3DataThread::image_3Emit(cv::Mat _t1)
+{
+    void *_a[] = { nullptr, const_cast<void*>(reinterpret_cast<const void*>(std::addressof(_t1))) };
+    QMetaObject::activate(this, &staticMetaObject, 0, _a);
 }
 struct qt_meta_stringdata_TemDataThread_t {
     QByteArrayData data[4];

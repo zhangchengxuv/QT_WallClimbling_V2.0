@@ -1,0 +1,12 @@
+[  6%] Automatic MOC and UIC for target wallclimbpackage
+[  6%] Built target wallclimbpackage_autogen
+Consolidate compiler generated dependencies of target wallclimbpackage
+[ 13%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+/home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: In member function ‘void MainWindow::display_camera3(cv::Mat)’:
+/home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:332:9: error: ‘class Ui::MainWindow’ has no member named ‘camera3Label’; did you mean ‘camera1Label’?
+  332 |     ui->camera3Label->setPixmap(QPixmap::fromImage(qimg3));
+      |         ^~~~~~~~~~~~
+      |         camera1Label
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:104：CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

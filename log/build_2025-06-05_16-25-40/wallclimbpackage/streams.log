@@ -1,0 +1,14 @@
+[0.007s] Invoking command in '/home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12
+[0.043s] [  6%] Automatic MOC and UIC for target wallclimbpackage
+[0.058s] [  6%] Built target wallclimbpackage_autogen
+[0.094s] Consolidate compiler generated dependencies of target wallclimbpackage
+[0.110s] [ 13%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[3.267s] /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: In member function ‘void MainWindow::display_camera3(cv::Mat)’:
+[3.267s] /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:332:9: error: ‘class Ui::MainWindow’ has no member named ‘camera3Label’; did you mean ‘camera1Label’?
+[3.267s]   332 |     ui->camera3Label->setPixmap(QPixmap::fromImage(qimg3));
+[3.267s]       |         ^~~~~~~~~~~~
+[3.267s]       |         camera1Label
+[4.671s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:104：CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o] 错误 1
+[4.671s] gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+[4.671s] gmake: *** [Makefile:146：all] 错误 2
+[4.673s] Invoked command in '/home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12

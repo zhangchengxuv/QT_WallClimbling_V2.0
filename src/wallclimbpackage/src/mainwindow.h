@@ -30,6 +30,8 @@ class VoltageWheelThread;
 class VoltageArmThread;
 class ImuDataThread;
 class Camera1DataThread;
+class Camera2DataThread;
+class Camera3DataThread;
 class WeighDataThread;
 class SpeedDataThread;
 class TemDataThread;
@@ -62,7 +64,6 @@ private slots:
     // void on_driverButton_clicked();
     // void on_wheelPushButton_clicked();
     void on_horizontalSlider_valueChanged(int value);
-    void on_armAngle_valueChanged(int value);
     void on_clockwise_clicked();
     void on_c_clockwise_clicked();
     void on_formerButton_clicked();
@@ -79,6 +80,7 @@ private slots:
     void displayrt4data(float turespeed4);
     void display_camera1(cv::Mat img1);
     void display_camera2(cv::Mat img1);
+    void display_camera3(cv::Mat img1);
     void display_weigh1(float dis_w1);
     void display_weigh2(float dis_w2);
 
@@ -112,6 +114,8 @@ private:
     VoltageArmThread * voltageArmThread;
     ImuDataThread * imuDataThread;
     Camera1DataThread * camera1DataThread;
+    Camera2DataThread * camera2DataThread;
+    Camera3DataThread * camera3DataThread;
     WeighDataThread * weighDataThread;
     SpeedDataThread * speedDataThread;
     TemDataThread * temDataThread;
@@ -263,12 +267,12 @@ public:
     {
 
     }
-    // run方法,在setArmVoltage.cpp中实现方法
-    void run();
-    void speed_data1_cb(const std_msgs::msg::Int32::SharedPtr speedmsg);
-    void speed_data2_cb(const std_msgs::msg::Int32::SharedPtr speedmsg);
-    void speed_data3_cb(const std_msgs::msg::Int32::SharedPtr speedmsg);
-    void speed_data4_cb(const std_msgs::msg::Int32::SharedPtr speedmsg);
+    // run方法
+    void run() override;
+    void speed_data1_cb(const std_msgs::msg::Int32 speedmsg);
+    void speed_data2_cb(const std_msgs::msg::Int32 speedmsg);
+    void speed_data3_cb(const std_msgs::msg::Int32 speedmsg);
+    void speed_data4_cb(const std_msgs::msg::Int32 speedmsg);
     // 创建发布节点
     std::shared_ptr<rclcpp::Node> speed_data_node_cpp;
     // 定义订阅方
@@ -328,25 +332,68 @@ public:
     }
     void run();
     void camera1_back(const sensor_msgs::msg::CompressedImage::SharedPtr img_msg);
-    void camera2_back(const sensor_msgs::msg::CompressedImage::SharedPtr img_msg);
     cv::Mat img1;
-    cv::Mat img2;
 private:
     // 创建节点
     std::shared_ptr<rclcpp::Node> camera_node_cpp;
     // 定义
     rclcpp::Subscription<sensor_msgs::msg::CompressedImage>::SharedPtr camera1_sub_;
-    rclcpp::Subscription<sensor_msgs::msg::CompressedImage>::SharedPtr camera2_sub_;
     // 回调函数
 signals:
     void image_1Emit(cv::Mat);
-    void image_2Emit(cv::Mat);
 
-    // void imu_data_cb(const std_msgs::msg::Float64MultiArray::SharedPtr msg);
-    // // 创建发布节点
-    // std::shared_ptr<rclcpp::Node> imu_data_node_cpp;
-    // // 定义电发布方
-    // rclcpp::Subscription<std_msgs::msg::Float64MultiArray>::SharedPtr imu_data_sub;
+};
+
+class Camera2DataThread : public QThread
+{
+    Q_OBJECT
+
+public:
+    explicit Camera2DataThread(QWidget *parent = nullptr)
+    {
+        Q_UNUSED(parent);
+    }
+    ~Camera2DataThread()
+    {
+        qDebug()<<"线程销毁"<<Qt::endl;
+    }
+    void run();
+    void camera2_back(const sensor_msgs::msg::CompressedImage::SharedPtr img_msg);
+    cv::Mat img2;
+private:
+    // 创建节点
+    std::shared_ptr<rclcpp::Node> camera2_node_cpp;
+    // 定义
+    rclcpp::Subscription<sensor_msgs::msg::CompressedImage>::SharedPtr camera2_sub_;
+    // 回调函数
+signals:
+    void image_2Emit(cv::Mat);
+};
+
+class Camera3DataThread : public QThread
+{
+    Q_OBJECT
+
+public:
+    explicit Camera3DataThread(QWidget *parent = nullptr)
+    {
+        Q_UNUSED(parent);
+    }
+    ~Camera3DataThread()
+    {
+        qDebug()<<"线程销毁"<<Qt::endl;
+    }
+    void run();
+    void camera3_back(const sensor_msgs::msg::CompressedImage::SharedPtr img_msg);
+    cv::Mat img3;
+private:
+    // 创建节点
+    std::shared_ptr<rclcpp::Node> camera3_node_cpp;
+    // 定义
+    rclcpp::Subscription<sensor_msgs::msg::CompressedImage>::SharedPtr camera3_sub_;
+    // 回调函数
+signals:
+    void image_3Emit(cv::Mat);
 };
 
 // 温度

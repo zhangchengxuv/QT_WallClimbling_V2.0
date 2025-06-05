@@ -11,7 +11,6 @@
 
 #include <QtCore/QVariant>
 #include <QtWidgets/QApplication>
-#include <QtWidgets/QDial>
 #include <QtWidgets/QFrame>
 #include <QtWidgets/QGridLayout>
 #include <QtWidgets/QHBoxLayout>
@@ -37,7 +36,6 @@ public:
     QLabel *label_10;
     QLabel *label_7;
     QLabel *label_8;
-    QDial *armAngle;
     QFrame *frame_3;
     QLabel *camera1Label;
     QLabel *label_16;
@@ -123,6 +121,9 @@ public:
     QLabel *label_14;
     QLineEdit *yawDisplay;
     QLabel *label_34;
+    QFrame *frame_13;
+    QLabel *label_37;
+    QLabel *camera3Label;
     QMenuBar *menubar;
     QStatusBar *statusbar;
 
@@ -130,7 +131,7 @@ public:
     {
         if (MainWindow->objectName().isEmpty())
             MainWindow->setObjectName(QString::fromUtf8("MainWindow"));
-        MainWindow->resize(1450, 1020);
+        MainWindow->resize(1962, 1020);
         centralwidget = new QWidget(MainWindow);
         centralwidget->setObjectName(QString::fromUtf8("centralwidget"));
         layoutWidget = new QWidget(centralwidget);
@@ -164,13 +165,6 @@ public:
 
         gridLayout->addWidget(label_8, 1, 2, 1, 1);
 
-        armAngle = new QDial(centralwidget);
-        armAngle->setObjectName(QString::fromUtf8("armAngle"));
-        armAngle->setGeometry(QRect(0, 0, 21, 20));
-        armAngle->setStyleSheet(QString::fromUtf8(""));
-        armAngle->setMaximum(360);
-        armAngle->setValue(180);
-        armAngle->setWrapping(false);
         frame_3 = new QFrame(centralwidget);
         frame_3->setObjectName(QString::fromUtf8("frame_3"));
         frame_3->setGeometry(QRect(10, 20, 640, 500));
@@ -185,7 +179,7 @@ public:
         label_16->setGeometry(QRect(10, 0, 81, 18));
         frame_4 = new QFrame(centralwidget);
         frame_4->setObjectName(QString::fromUtf8("frame_4"));
-        frame_4->setGeometry(QRect(800, 20, 640, 500));
+        frame_4->setGeometry(QRect(660, 20, 640, 500));
         frame_4->setFrameShape(QFrame::Shape::StyledPanel);
         frame_4->setFrameShadow(QFrame::Shadow::Raised);
         camera2Label = new QLabel(frame_4);
@@ -523,10 +517,21 @@ public:
         label_34 = new QLabel(frame_12);
         label_34->setObjectName(QString::fromUtf8("label_34"));
         label_34->setGeometry(QRect(20, 10, 91, 21));
+        frame_13 = new QFrame(centralwidget);
+        frame_13->setObjectName(QString::fromUtf8("frame_13"));
+        frame_13->setGeometry(QRect(1310, 20, 640, 500));
+        frame_13->setFrameShape(QFrame::Shape::StyledPanel);
+        frame_13->setFrameShadow(QFrame::Shadow::Raised);
+        label_37 = new QLabel(frame_13);
+        label_37->setObjectName(QString::fromUtf8("label_37"));
+        label_37->setGeometry(QRect(10, 0, 81, 18));
+        camera3Label = new QLabel(frame_13);
+        camera3Label->setObjectName(QString::fromUtf8("camera3Label"));
+        camera3Label->setGeometry(QRect(0, 20, 640, 480));
         MainWindow->setCentralWidget(centralwidget);
         menubar = new QMenuBar(MainWindow);
         menubar->setObjectName(QString::fromUtf8("menubar"));
-        menubar->setGeometry(QRect(0, 0, 1450, 27));
+        menubar->setGeometry(QRect(0, 0, 1962, 27));
         MainWindow->setMenuBar(menubar);
         statusbar = new QStatusBar(MainWindow);
         statusbar->setObjectName(QString::fromUtf8("statusbar"));
@@ -596,6 +601,8 @@ public:
         label_13->setText(QCoreApplication::translate("MainWindow", "\344\277\257\344\273\260\357\274\232", nullptr));
         label_14->setText(QCoreApplication::translate("MainWindow", "\345\201\217\350\210\252\357\274\232", nullptr));
         label_34->setText(QCoreApplication::translate("MainWindow", "\347\212\266\346\200\201\346\230\276\347\244\272", nullptr));
+        label_37->setText(QCoreApplication::translate("MainWindow", "Camera_3", nullptr));
+        camera3Label->setText(QCoreApplication::translate("MainWindow", "<html><head/><body><p align=\"center\">\346\227\240\344\277\241\345\217\267\350\276\223\345\205\245\357\274\201</p></body></html>", nullptr));
     } // retranslateUi
 
 };

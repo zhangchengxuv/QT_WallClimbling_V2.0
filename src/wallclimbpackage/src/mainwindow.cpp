@@ -18,8 +18,6 @@ MainWindow::MainWindow(QWidget *parent)
     ui->speed_text_cb->setPlaceholderText("0");
     ui->voltage_text_cb->setPlaceholderText("0");
     ui->voltage_text_cb_2->setPlaceholderText("0");
-    // 设置旋钮绕过最大最小值，形成循环
-    ui->armAngle->setWrapping(true);
 
     ui->pushButton_2->setCheckable(true);
     ui->levelCalibration->setCheckable(true);
@@ -40,6 +38,12 @@ MainWindow::MainWindow(QWidget *parent)
     // camera_1
     camera1DataThread = new Camera1DataThread(this);
     camera1DataThread->start();
+    // camera_2
+    camera2DataThread = new Camera2DataThread(this);
+    camera2DataThread->start();
+    // camera_3
+    camera3DataThread = new Camera3DataThread(this);
+    camera3DataThread->start();
     // 拉力传感器
     weighDataThread = new WeighDataThread(this);
     weighDataThread->start();
@@ -67,7 +71,9 @@ MainWindow::MainWindow(QWidget *parent)
     // camera1信号到一个槽函数
     connect(camera1DataThread,&Camera1DataThread::image_1Emit,this,&MainWindow::display_camera1,Qt::BlockingQueuedConnection);
     // camera2信号到一个槽函数
-    connect(camera1DataThread,&Camera1DataThread::image_2Emit,this,&MainWindow::display_camera2,Qt::BlockingQueuedConnection);
+    connect(camera2DataThread,&Camera2DataThread::image_2Emit,this,&MainWindow::display_camera2,Qt::BlockingQueuedConnection);
+    // camera3信号到一个槽函数
+    connect(camera3DataThread,&Camera3DataThread::image_3Emit,this,&MainWindow::display_camera3,Qt::BlockingQueuedConnection);
     // // 测试label显示图片
     // QImage *img = new QImage;
     // img->load("/home/zhangchenxu/Pictures/摄像头/01.jpg");
@@ -301,6 +307,7 @@ void MainWindow::display_camera1(cv::Mat img1)
     // ui->camera1Label->setScaledContents(true); //开启后无法正常显示？
 
 }
+
 void MainWindow::display_camera2(cv::Mat img2)
 {
     cv::Mat rgb2;
@@ -312,41 +319,20 @@ void MainWindow::display_camera2(cv::Mat img2)
                    QImage::Format_RGB888);
 
     ui->camera2Label->setPixmap(QPixmap::fromImage(qimg2));
-    // ui->camera1Label->setScaledContents(true); //开启后无法正常显示？
 }
-
-
-
-
-bool isFirstTime = true; // 用于标记是否是首次调用
-void MainWindow::on_armAngle_valueChanged(int value)
+void MainWindow::display_camera3(cv::Mat img3)
 {
-    static int temp = 180; // 初始化 temp 为 180 或其他大于180的值
-    int newValue;
-    if(isFirstTime && value < 180)
-    {
-        // qDebug() << value - 180; // 首次调用且输入值小于180时，输出负值
-        isFirstTime = false; // 标记为非首次调用
-    }
-    if(value > 180)
-    {
-        newValue = value - 180;
-    }
-    else
-    {
-        newValue = value + 180;
-    }
-    if(newValue > temp)
-    {
-        // qDebug() << newValue;
-    }
-    else
-    {
-        // qDebug() << newValue - 360;
-    }
-    isFirstTime = false; // 标记为非首次调用
-    temp = newValue; // 更新 temp 为当前的 newValue
+    cv::Mat rgb3;
+    QImage qimg3;
+    cv::cvtColor(img3, rgb3, CV_BGR2RGB);
+    qimg3 = QImage((const unsigned char*)(rgb3.data),
+                   rgb3.cols, rgb3.rows,
+                   rgb3.cols*rgb3.channels(),
+                   QImage::Format_RGB888);
+
+    ui->camera3Label->setPixmap(QPixmap::fromImage(qimg3));
 }
+
 
 
 // 以下均是改变机械臂方向的实现
@@ -532,7 +518,7 @@ void MainWindow::on_pushButton_2_toggled(bool checked)
     }
     if(!flag_pub_)
     {
-        flag_pub_ = arm_talker_node_cpp->create_publisher<std_msgs::msg::Int32>("flag",2);
+        flag_pub_ = arm_talker_node_cpp->create_publisher<std_msgs::msg::Int32>("mode_flag",2);
     }
     if (checked) {
         // 如果按钮被按下（checked 为 true），输出 1

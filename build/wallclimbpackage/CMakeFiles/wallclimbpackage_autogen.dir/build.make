@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage
+CMAKE_SOURCE_DIR = /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage
+CMAKE_BINARY_DIR = /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage
 
 # Utility rule file for wallclimbpackage_autogen.
 
@@ -67,8 +67,8 @@ include CMakeFiles/wallclimbpackage_autogen.dir/compiler_depend.make
 include CMakeFiles/wallclimbpackage_autogen.dir/progress.make
 
 CMakeFiles/wallclimbpackage_autogen:
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --blue --bold --progress-dir=/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target wallclimbpackage"
-	/usr/bin/cmake -E cmake_autogen /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/CMakeFiles/wallclimbpackage_autogen.dir/AutogenInfo.json Debug
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --blue --bold --progress-dir=/home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target wallclimbpackage"
+	/usr/bin/cmake -E cmake_autogen /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage/CMakeFiles/wallclimbpackage_autogen.dir/AutogenInfo.json Debug
 
 wallclimbpackage_autogen: CMakeFiles/wallclimbpackage_autogen
 wallclimbpackage_autogen: CMakeFiles/wallclimbpackage_autogen.dir/build.make
@@ -83,6 +83,6 @@ CMakeFiles/wallclimbpackage_autogen.dir/clean:
 .PHONY : CMakeFiles/wallclimbpackage_autogen.dir/clean
 
 CMakeFiles/wallclimbpackage_autogen.dir/depend:
-	cd /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/CMakeFiles/wallclimbpackage_autogen.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage/CMakeFiles/wallclimbpackage_autogen.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/wallclimbpackage_autogen.dir/depend
 
