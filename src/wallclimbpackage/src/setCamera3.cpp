@@ -19,8 +19,6 @@ void Camera3DataThread::camera3_back(const sensor_msgs::msg::CompressedImage::Sh
 {
     // 将ROS压缩图像消息转换为OpenCV图像
     cv_bridge::CvImagePtr cv_ptr_3 = cv_bridge::toCvCopy(img_msg_3, sensor_msgs::image_encodings::BGR8);
-    // qDebug() << "";
-    // QThread::sleep(0.01);
     img3 = cv_ptr_3->image;
     emit image_3Emit(img3);
 }

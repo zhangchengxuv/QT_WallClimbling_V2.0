@@ -14,53 +14,6 @@
    <string>爬壁机器人控制终端</string>
   </property>
   <widget class="QWidget" name="centralwidget">
-   <widget class="QWidget" name="layoutWidget">
-    <property name="geometry">
-     <rect>
-      <x>130</x>
-      <y>560</y>
-      <width>241</width>
-      <height>108</height>
-     </rect>
-    </property>
-    <layout class="QGridLayout" name="gridLayout">
-     <item row="1" column="0">
-      <widget class="QLabel" name="label_9">
-       <property name="text">
-        <string>      j:左转</string>
-       </property>
-      </widget>
-     </item>
-     <item row="0" column="1">
-      <widget class="QLabel" name="label_6">
-       <property name="text">
-        <string>      i:前进</string>
-       </property>
-      </widget>
-     </item>
-     <item row="1" column="1">
-      <widget class="QLabel" name="label_10">
-       <property name="text">
-        <string>      k:停止</string>
-       </property>
-      </widget>
-     </item>
-     <item row="2" column="1">
-      <widget class="QLabel" name="label_7">
-       <property name="text">
-        <string>      &lt;:后退</string>
-       </property>
-      </widget>
-     </item>
-     <item row="1" column="2">
-      <widget class="QLabel" name="label_8">
-       <property name="text">
-        <string>      l:右转</string>
-       </property>
-      </widget>
-     </item>
-    </layout>
-   </widget>
    <widget class="QFrame" name="frame_3">
     <property name="geometry">
      <rect>
@@ -109,7 +62,7 @@
    <widget class="QFrame" name="frame_4">
     <property name="geometry">
      <rect>
-      <x>660</x>
+      <x>1310</x>
       <y>20</y>
       <width>640</width>
       <height>500</height>
@@ -155,9 +108,9 @@
     <property name="geometry">
      <rect>
       <x>10</x>
-      <y>680</y>
+      <y>530</y>
       <width>510</width>
-      <height>290</height>
+      <height>411</height>
      </rect>
     </property>
     <property name="frameShape">
@@ -443,10 +396,10 @@
    <widget class="QFrame" name="frame_8">
     <property name="geometry">
      <rect>
-      <x>530</x>
-      <y>680</y>
+      <x>780</x>
+      <y>530</y>
       <width>510</width>
-      <height>290</height>
+      <height>411</height>
      </rect>
     </property>
     <property name="frameShape">
@@ -653,8 +606,8 @@
    <widget class="QFrame" name="frame_12">
     <property name="geometry">
      <rect>
-      <x>1050</x>
-      <y>560</y>
+      <x>1560</x>
+      <y>530</y>
       <width>391</width>
       <height>411</height>
      </rect>
@@ -1131,7 +1084,7 @@ QPushButton:pressed {
    <widget class="QFrame" name="frame_13">
     <property name="geometry">
      <rect>
-      <x>1310</x>
+      <x>660</x>
       <y>20</y>
       <width>640</width>
       <height>500</height>

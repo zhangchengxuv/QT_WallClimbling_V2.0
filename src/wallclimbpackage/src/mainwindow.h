@@ -304,16 +304,42 @@ public:
     }
     // run方法,在setArmVoltage.cpp中实现方法
     void run();
-    void weigh1_data_cb(const std_msgs::msg::Float64 weigh1_msg);
-    void weigh2_data_cb(const std_msgs::msg::Float64 weigh2_msg);
+    void weigh1_data_cb(const std_msgs::msg::Int32 weigh1_msg);
+    void weigh2_data_cb(const std_msgs::msg::Int32 weigh2_msg);
     // 创建节点
     std::shared_ptr<rclcpp::Node> weigh_data_node_cpp;
     // 定义
-    rclcpp::Subscription<std_msgs::msg::Float64>::SharedPtr weigh1_sub_;
-    rclcpp::Subscription<std_msgs::msg::Float64>::SharedPtr weigh2_sub_;
+    rclcpp::Subscription<std_msgs::msg::Int32>::SharedPtr weigh1_sub_;
+    rclcpp::Subscription<std_msgs::msg::Int32>::SharedPtr weigh2_sub_;
 signals:
     void weigh1_emit(float w1_data);
     void weigh2_emit(float w2_data);
+};
+
+// 温度及其他传感器
+class TemDataThread : public QThread
+{
+    Q_OBJECT
+
+public:
+    explicit TemDataThread(QWidget *parent = nullptr)
+    {
+        Q_UNUSED(parent);
+    }
+    ~TemDataThread()
+    {
+
+    }
+
+    void run();
+    void tem_data_cb(const std_msgs::msg::Int32 tem_msg);
+    // 创建节点
+    std::shared_ptr<rclcpp::Node> sensor_data_node_cpp;
+    rclcpp::Subscription<std_msgs::msg::Int32>::SharedPtr tem_lis;
+
+signals:
+    void tem_emit(int tem_data);
+
 };
 
 // camera显示线程
@@ -396,27 +422,7 @@ signals:
     void image_3Emit(cv::Mat);
 };
 
-// 温度
-class TemDataThread : public QThread
-{
-    Q_OBJECT
 
-public:
-    explicit TemDataThread(QWidget *parent = nullptr)
-    {
-        Q_UNUSED(parent);
-    }
-    ~TemDataThread()
-    {
-
-    }
-
-    void run();
-
-signals:
-    void tem_emit(int tem_data);
-
-};
 
 
 

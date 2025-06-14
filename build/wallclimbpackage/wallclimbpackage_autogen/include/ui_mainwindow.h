@@ -29,13 +29,6 @@ class Ui_MainWindow
 {
 public:
     QWidget *centralwidget;
-    QWidget *layoutWidget;
-    QGridLayout *gridLayout;
-    QLabel *label_9;
-    QLabel *label_6;
-    QLabel *label_10;
-    QLabel *label_7;
-    QLabel *label_8;
     QFrame *frame_3;
     QLabel *camera1Label;
     QLabel *label_16;
@@ -49,7 +42,7 @@ public:
     QLineEdit *speed_text_cb;
     QSlider *speedSlider;
     QLabel *label;
-    QWidget *layoutWidget1;
+    QWidget *layoutWidget;
     QHBoxLayout *horizontalLayout_2;
     QPushButton *twistKeyboard;
     QPushButton *pushButton_2;
@@ -67,7 +60,7 @@ public:
     QFrame *frame;
     QPushButton *c_clockwise;
     QPushButton *clockwise;
-    QWidget *layoutWidget2;
+    QWidget *layoutWidget1;
     QGridLayout *gridLayout_2;
     QPushButton *backButton;
     QPushButton *leftButton;
@@ -112,7 +105,7 @@ public:
     QLineEdit *rb_speed;
     QFrame *frame_2;
     QLabel *label_15;
-    QWidget *layoutWidget3;
+    QWidget *layoutWidget2;
     QHBoxLayout *horizontalLayout;
     QLabel *label_12;
     QLineEdit *rollDisplay;
@@ -134,37 +127,6 @@ public:
         MainWindow->resize(1962, 1020);
         centralwidget = new QWidget(MainWindow);
         centralwidget->setObjectName(QString::fromUtf8("centralwidget"));
-        layoutWidget = new QWidget(centralwidget);
-        layoutWidget->setObjectName(QString::fromUtf8("layoutWidget"));
-        layoutWidget->setGeometry(QRect(130, 560, 241, 108));
-        gridLayout = new QGridLayout(layoutWidget);
-        gridLayout->setObjectName(QString::fromUtf8("gridLayout"));
-        gridLayout->setContentsMargins(0, 0, 0, 0);
-        label_9 = new QLabel(layoutWidget);
-        label_9->setObjectName(QString::fromUtf8("label_9"));
-
-        gridLayout->addWidget(label_9, 1, 0, 1, 1);
-
-        label_6 = new QLabel(layoutWidget);
-        label_6->setObjectName(QString::fromUtf8("label_6"));
-
-        gridLayout->addWidget(label_6, 0, 1, 1, 1);
-
-        label_10 = new QLabel(layoutWidget);
-        label_10->setObjectName(QString::fromUtf8("label_10"));
-
-        gridLayout->addWidget(label_10, 1, 1, 1, 1);
-
-        label_7 = new QLabel(layoutWidget);
-        label_7->setObjectName(QString::fromUtf8("label_7"));
-
-        gridLayout->addWidget(label_7, 2, 1, 1, 1);
-
-        label_8 = new QLabel(layoutWidget);
-        label_8->setObjectName(QString::fromUtf8("label_8"));
-
-        gridLayout->addWidget(label_8, 1, 2, 1, 1);
-
         frame_3 = new QFrame(centralwidget);
         frame_3->setObjectName(QString::fromUtf8("frame_3"));
         frame_3->setGeometry(QRect(10, 20, 640, 500));
@@ -179,7 +141,7 @@ public:
         label_16->setGeometry(QRect(10, 0, 81, 18));
         frame_4 = new QFrame(centralwidget);
         frame_4->setObjectName(QString::fromUtf8("frame_4"));
-        frame_4->setGeometry(QRect(660, 20, 640, 500));
+        frame_4->setGeometry(QRect(1310, 20, 640, 500));
         frame_4->setFrameShape(QFrame::Shape::StyledPanel);
         frame_4->setFrameShadow(QFrame::Shadow::Raised);
         camera2Label = new QLabel(frame_4);
@@ -191,7 +153,7 @@ public:
         label_17->setGeometry(QRect(10, 0, 81, 18));
         frame_7 = new QFrame(centralwidget);
         frame_7->setObjectName(QString::fromUtf8("frame_7"));
-        frame_7->setGeometry(QRect(10, 680, 510, 290));
+        frame_7->setGeometry(QRect(10, 530, 510, 411));
         frame_7->setFrameShape(QFrame::Shape::StyledPanel);
         frame_7->setFrameShadow(QFrame::Shadow::Raised);
         frame_5 = new QFrame(frame_7);
@@ -226,23 +188,23 @@ public:
         label = new QLabel(frame_5);
         label->setObjectName(QString::fromUtf8("label"));
         label->setGeometry(QRect(19, 100, 102, 20));
-        layoutWidget1 = new QWidget(frame_5);
-        layoutWidget1->setObjectName(QString::fromUtf8("layoutWidget1"));
-        layoutWidget1->setGeometry(QRect(20, 30, 421, 32));
-        horizontalLayout_2 = new QHBoxLayout(layoutWidget1);
+        layoutWidget = new QWidget(frame_5);
+        layoutWidget->setObjectName(QString::fromUtf8("layoutWidget"));
+        layoutWidget->setGeometry(QRect(20, 30, 421, 32));
+        horizontalLayout_2 = new QHBoxLayout(layoutWidget);
         horizontalLayout_2->setObjectName(QString::fromUtf8("horizontalLayout_2"));
         horizontalLayout_2->setContentsMargins(0, 0, 0, 0);
-        twistKeyboard = new QPushButton(layoutWidget1);
+        twistKeyboard = new QPushButton(layoutWidget);
         twistKeyboard->setObjectName(QString::fromUtf8("twistKeyboard"));
 
         horizontalLayout_2->addWidget(twistKeyboard);
 
-        pushButton_2 = new QPushButton(layoutWidget1);
+        pushButton_2 = new QPushButton(layoutWidget);
         pushButton_2->setObjectName(QString::fromUtf8("pushButton_2"));
 
         horizontalLayout_2->addWidget(pushButton_2);
 
-        levelCalibration = new QPushButton(layoutWidget1);
+        levelCalibration = new QPushButton(layoutWidget);
         levelCalibration->setObjectName(QString::fromUtf8("levelCalibration"));
 
         horizontalLayout_2->addWidget(levelCalibration);
@@ -280,7 +242,7 @@ public:
         label_27->setGeometry(QRect(20, 10, 91, 21));
         frame_8 = new QFrame(centralwidget);
         frame_8->setObjectName(QString::fromUtf8("frame_8"));
-        frame_8->setGeometry(QRect(530, 680, 510, 290));
+        frame_8->setGeometry(QRect(780, 530, 510, 411));
         frame_8->setFrameShape(QFrame::Shape::StyledPanel);
         frame_8->setFrameShadow(QFrame::Shadow::Raised);
         frame = new QFrame(frame_8);
@@ -294,43 +256,43 @@ public:
         clockwise = new QPushButton(frame);
         clockwise->setObjectName(QString::fromUtf8("clockwise"));
         clockwise->setGeometry(QRect(330, 180, 80, 41));
-        layoutWidget2 = new QWidget(frame);
-        layoutWidget2->setObjectName(QString::fromUtf8("layoutWidget2"));
-        layoutWidget2->setGeometry(QRect(60, 10, 351, 111));
-        gridLayout_2 = new QGridLayout(layoutWidget2);
+        layoutWidget1 = new QWidget(frame);
+        layoutWidget1->setObjectName(QString::fromUtf8("layoutWidget1"));
+        layoutWidget1->setGeometry(QRect(60, 10, 351, 111));
+        gridLayout_2 = new QGridLayout(layoutWidget1);
         gridLayout_2->setObjectName(QString::fromUtf8("gridLayout_2"));
         gridLayout_2->setContentsMargins(0, 0, 0, 0);
-        backButton = new QPushButton(layoutWidget2);
+        backButton = new QPushButton(layoutWidget1);
         backButton->setObjectName(QString::fromUtf8("backButton"));
 
         gridLayout_2->addWidget(backButton, 2, 1, 1, 1);
 
-        leftButton = new QPushButton(layoutWidget2);
+        leftButton = new QPushButton(layoutWidget1);
         leftButton->setObjectName(QString::fromUtf8("leftButton"));
 
         gridLayout_2->addWidget(leftButton, 1, 0, 1, 1);
 
-        formerButton = new QPushButton(layoutWidget2);
+        formerButton = new QPushButton(layoutWidget1);
         formerButton->setObjectName(QString::fromUtf8("formerButton"));
 
         gridLayout_2->addWidget(formerButton, 0, 1, 1, 1);
 
-        rightButton = new QPushButton(layoutWidget2);
+        rightButton = new QPushButton(layoutWidget1);
         rightButton->setObjectName(QString::fromUtf8("rightButton"));
 
         gridLayout_2->addWidget(rightButton, 1, 2, 1, 1);
 
-        removeBu1 = new QPushButton(layoutWidget2);
+        removeBu1 = new QPushButton(layoutWidget1);
         removeBu1->setObjectName(QString::fromUtf8("removeBu1"));
 
         gridLayout_2->addWidget(removeBu1, 2, 0, 1, 1);
 
-        removeBu2 = new QPushButton(layoutWidget2);
+        removeBu2 = new QPushButton(layoutWidget1);
         removeBu2->setObjectName(QString::fromUtf8("removeBu2"));
 
         gridLayout_2->addWidget(removeBu2, 2, 2, 1, 1);
 
-        stopBu = new QPushButton(layoutWidget2);
+        stopBu = new QPushButton(layoutWidget1);
         stopBu->setObjectName(QString::fromUtf8("stopBu"));
 
         gridLayout_2->addWidget(stopBu, 1, 1, 1, 1);
@@ -361,7 +323,7 @@ public:
         label_28->setGeometry(QRect(20, 10, 91, 21));
         frame_12 = new QFrame(centralwidget);
         frame_12->setObjectName(QString::fromUtf8("frame_12"));
-        frame_12->setGeometry(QRect(1050, 560, 391, 411));
+        frame_12->setGeometry(QRect(1560, 530, 391, 411));
         frame_12->setFrameShape(QFrame::Shape::StyledPanel);
         frame_12->setFrameShadow(QFrame::Shadow::Raised);
         frame_10 = new QFrame(frame_12);
@@ -475,40 +437,40 @@ public:
         label_15 = new QLabel(frame_2);
         label_15->setObjectName(QString::fromUtf8("label_15"));
         label_15->setGeometry(QRect(10, 10, 91, 21));
-        layoutWidget3 = new QWidget(frame_2);
-        layoutWidget3->setObjectName(QString::fromUtf8("layoutWidget3"));
-        layoutWidget3->setGeometry(QRect(10, 40, 351, 31));
-        horizontalLayout = new QHBoxLayout(layoutWidget3);
+        layoutWidget2 = new QWidget(frame_2);
+        layoutWidget2->setObjectName(QString::fromUtf8("layoutWidget2"));
+        layoutWidget2->setGeometry(QRect(10, 40, 351, 31));
+        horizontalLayout = new QHBoxLayout(layoutWidget2);
         horizontalLayout->setObjectName(QString::fromUtf8("horizontalLayout"));
         horizontalLayout->setContentsMargins(0, 0, 0, 0);
-        label_12 = new QLabel(layoutWidget3);
+        label_12 = new QLabel(layoutWidget2);
         label_12->setObjectName(QString::fromUtf8("label_12"));
 
         horizontalLayout->addWidget(label_12);
 
-        rollDisplay = new QLineEdit(layoutWidget3);
+        rollDisplay = new QLineEdit(layoutWidget2);
         rollDisplay->setObjectName(QString::fromUtf8("rollDisplay"));
         rollDisplay->setAlignment(Qt::AlignmentFlag::AlignRight|Qt::AlignmentFlag::AlignTrailing|Qt::AlignmentFlag::AlignVCenter);
 
         horizontalLayout->addWidget(rollDisplay);
 
-        label_13 = new QLabel(layoutWidget3);
+        label_13 = new QLabel(layoutWidget2);
         label_13->setObjectName(QString::fromUtf8("label_13"));
 
         horizontalLayout->addWidget(label_13);
 
-        pitchDisplay = new QLineEdit(layoutWidget3);
+        pitchDisplay = new QLineEdit(layoutWidget2);
         pitchDisplay->setObjectName(QString::fromUtf8("pitchDisplay"));
         pitchDisplay->setAlignment(Qt::AlignmentFlag::AlignRight|Qt::AlignmentFlag::AlignTrailing|Qt::AlignmentFlag::AlignVCenter);
 
         horizontalLayout->addWidget(pitchDisplay);
 
-        label_14 = new QLabel(layoutWidget3);
+        label_14 = new QLabel(layoutWidget2);
         label_14->setObjectName(QString::fromUtf8("label_14"));
 
         horizontalLayout->addWidget(label_14);
 
-        yawDisplay = new QLineEdit(layoutWidget3);
+        yawDisplay = new QLineEdit(layoutWidget2);
         yawDisplay->setObjectName(QString::fromUtf8("yawDisplay"));
         yawDisplay->setAlignment(Qt::AlignmentFlag::AlignRight|Qt::AlignmentFlag::AlignTrailing|Qt::AlignmentFlag::AlignVCenter);
 
@@ -519,7 +481,7 @@ public:
         label_34->setGeometry(QRect(20, 10, 91, 21));
         frame_13 = new QFrame(centralwidget);
         frame_13->setObjectName(QString::fromUtf8("frame_13"));
-        frame_13->setGeometry(QRect(1310, 20, 640, 500));
+        frame_13->setGeometry(QRect(660, 20, 640, 500));
         frame_13->setFrameShape(QFrame::Shape::StyledPanel);
         frame_13->setFrameShadow(QFrame::Shadow::Raised);
         label_37 = new QLabel(frame_13);
@@ -545,11 +507,6 @@ public:
     void retranslateUi(QMainWindow *MainWindow)
     {
         MainWindow->setWindowTitle(QCoreApplication::translate("MainWindow", "\347\210\254\345\243\201\346\234\272\345\231\250\344\272\272\346\216\247\345\210\266\347\273\210\347\253\257", nullptr));
-        label_9->setText(QCoreApplication::translate("MainWindow", "      j:\345\267\246\350\275\254", nullptr));
-        label_6->setText(QCoreApplication::translate("MainWindow", "      i:\345\211\215\350\277\233", nullptr));
-        label_10->setText(QCoreApplication::translate("MainWindow", "      k:\345\201\234\346\255\242", nullptr));
-        label_7->setText(QCoreApplication::translate("MainWindow", "      <:\345\220\216\351\200\200", nullptr));
-        label_8->setText(QCoreApplication::translate("MainWindow", "      l:\345\217\263\350\275\254", nullptr));
         camera1Label->setText(QCoreApplication::translate("MainWindow", "\346\227\240\344\277\241\345\217\267\350\276\223\345\205\245\357\274\201", nullptr));
         label_16->setText(QCoreApplication::translate("MainWindow", "Camera_1", nullptr));
         camera2Label->setText(QCoreApplication::translate("MainWindow", "\346\227\240\344\277\241\345\217\267\350\276\223\345\205\245\357\274\201", nullptr));
