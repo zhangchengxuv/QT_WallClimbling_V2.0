@@ -1,0 +1,4 @@
+/home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/settem.cpp: In member function ‘void TemDataThread::roughness_data_cb(std_msgs::msg::Int32)’:
+/home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/settem.cpp:30:66: warning: unused parameter ‘roughness_msg’ [-Wunused-parameter]
+   30 | void TemDataThread::roughness_data_cb(const std_msgs::msg::Int32 roughness_msg)
+      |                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~

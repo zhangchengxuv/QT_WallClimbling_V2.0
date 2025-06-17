@@ -70,9 +70,6 @@ private slots:
     void on_rightButton_clicked();
     void on_backButton_clicked();
     void on_leftButton_clicked();
-
-
-
     void display_imu(double dis_r, double dis_p, double dis_y);
     void displayrt1data(float turespeed1);
     void displayrt2data(float turespeed2);
@@ -83,27 +80,15 @@ private slots:
     void display_camera3(cv::Mat img1);
     void display_weigh1(float dis_w1);
     void display_weigh2(float dis_w2);
-
     void display_tem(int tem);
-
-
+    void display_thick(int thick);
     void on_pushButton_clicked();
-
     void on_pushButton_2_toggled(bool checked);
-
     void on_downButton_clicked();
-
     void on_stopButton_clicked();
-
     void on_levelCalibration_toggled(bool checked);
-
-
-
-
     void on_removeBu1_clicked();
-
     void on_removeBu2_clicked();
-
     void on_stopBu_clicked();
 
 private:
@@ -333,12 +318,18 @@ public:
 
     void run();
     void tem_data_cb(const std_msgs::msg::Int32 tem_msg);
+    void thickness_data_cb(const std_msgs::msg::Int32 thickness_msg);
+    void roughness_data_cb(const std_msgs::msg::Int32 roughness_msg);
     // 创建节点
     std::shared_ptr<rclcpp::Node> sensor_data_node_cpp;
     rclcpp::Subscription<std_msgs::msg::Int32>::SharedPtr tem_lis;
+    rclcpp::Subscription<std_msgs::msg::Int32>::SharedPtr thickness_lis;
+    rclcpp::Subscription<std_msgs::msg::Int32>::SharedPtr roughness_lis;
 
 signals:
     void tem_emit(int tem_data);
+    void thickness_emit(int thickness_data);
+    void roughness_emit(int roughness_data);
 
 };
 

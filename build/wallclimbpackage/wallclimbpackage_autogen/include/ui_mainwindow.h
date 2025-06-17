@@ -77,7 +77,7 @@ public:
     QFrame *frame_12;
     QFrame *frame_10;
     QLabel *label_32;
-    QLineEdit *lineEdit;
+    QLineEdit *thick_play;
     QLineEdit *lineEdit_2;
     QLabel *label_33;
     QFrame *frame_11;
@@ -334,9 +334,9 @@ public:
         label_32 = new QLabel(frame_10);
         label_32->setObjectName(QString::fromUtf8("label_32"));
         label_32->setGeometry(QRect(10, 5, 91, 31));
-        lineEdit = new QLineEdit(frame_10);
-        lineEdit->setObjectName(QString::fromUtf8("lineEdit"));
-        lineEdit->setGeometry(QRect(80, 10, 80, 25));
+        thick_play = new QLineEdit(frame_10);
+        thick_play->setObjectName(QString::fromUtf8("thick_play"));
+        thick_play->setGeometry(QRect(80, 10, 80, 25));
         lineEdit_2 = new QLineEdit(frame_10);
         lineEdit_2->setObjectName(QString::fromUtf8("lineEdit_2"));
         lineEdit_2->setGeometry(QRect(250, 10, 80, 25));

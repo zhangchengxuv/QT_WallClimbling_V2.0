@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage
+CMAKE_SOURCE_DIR = /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage
+CMAKE_BINARY_DIR = /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/build/wallclimbpackage
 
 # Include any dependencies generated for this target.
 include CMakeFiles/wallclimbpackage.dir/depend.make
@@ -72,184 +72,184 @@ include CMakeFiles/wallclimbpackage.dir/flags.make
 CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o: CMakeFiles/wallclimbpackage.dir/flags.make
 CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o: wallclimbpackage_autogen/mocs_compilation.cpp
 CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o: CMakeFiles/wallclimbpackage.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o -MF CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o.d -o CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o -c /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/mocs_compilation.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/build/wallclimbpackage/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o -MF CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o.d -o CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o -c /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/build/wallclimbpackage/wallclimbpackage_autogen/mocs_compilation.cpp
 
 CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/mocs_compilation.cpp > CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/build/wallclimbpackage/wallclimbpackage_autogen/mocs_compilation.cpp > CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.i
 
 CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/mocs_compilation.cpp -o CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/build/wallclimbpackage/wallclimbpackage_autogen/mocs_compilation.cpp -o CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.s
 
 CMakeFiles/wallclimbpackage.dir/src/main.cpp.o: CMakeFiles/wallclimbpackage.dir/flags.make
-CMakeFiles/wallclimbpackage.dir/src/main.cpp.o: /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/main.cpp
+CMakeFiles/wallclimbpackage.dir/src/main.cpp.o: /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/main.cpp
 CMakeFiles/wallclimbpackage.dir/src/main.cpp.o: CMakeFiles/wallclimbpackage.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/wallclimbpackage.dir/src/main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wallclimbpackage.dir/src/main.cpp.o -MF CMakeFiles/wallclimbpackage.dir/src/main.cpp.o.d -o CMakeFiles/wallclimbpackage.dir/src/main.cpp.o -c /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/build/wallclimbpackage/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/wallclimbpackage.dir/src/main.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wallclimbpackage.dir/src/main.cpp.o -MF CMakeFiles/wallclimbpackage.dir/src/main.cpp.o.d -o CMakeFiles/wallclimbpackage.dir/src/main.cpp.o -c /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/main.cpp
 
 CMakeFiles/wallclimbpackage.dir/src/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/wallclimbpackage.dir/src/main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/main.cpp > CMakeFiles/wallclimbpackage.dir/src/main.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/main.cpp > CMakeFiles/wallclimbpackage.dir/src/main.cpp.i
 
 CMakeFiles/wallclimbpackage.dir/src/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/wallclimbpackage.dir/src/main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/main.cpp -o CMakeFiles/wallclimbpackage.dir/src/main.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/main.cpp -o CMakeFiles/wallclimbpackage.dir/src/main.cpp.s
 
 CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o: CMakeFiles/wallclimbpackage.dir/flags.make
-CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o: /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp
+CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o: /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/mainwindow.cpp
 CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o: CMakeFiles/wallclimbpackage.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o -MF CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o.d -o CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o -c /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/build/wallclimbpackage/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o -MF CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o.d -o CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o -c /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/mainwindow.cpp
 
 CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp > CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/mainwindow.cpp > CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.i
 
 CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp -o CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/mainwindow.cpp -o CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.s
 
 CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o: CMakeFiles/wallclimbpackage.dir/flags.make
-CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o: /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setDriverSpeed.cpp
+CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o: /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setDriverSpeed.cpp
 CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o: CMakeFiles/wallclimbpackage.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o -MF CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o.d -o CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o -c /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setDriverSpeed.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/build/wallclimbpackage/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o -MF CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o.d -o CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o -c /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setDriverSpeed.cpp
 
 CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setDriverSpeed.cpp > CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setDriverSpeed.cpp > CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.i
 
 CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setDriverSpeed.cpp -o CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setDriverSpeed.cpp -o CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.s
 
 CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o: CMakeFiles/wallclimbpackage.dir/flags.make
-CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o: /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp
+CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o: /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setWheelVoltage.cpp
 CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o: CMakeFiles/wallclimbpackage.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o -MF CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o.d -o CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o -c /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/build/wallclimbpackage/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o -MF CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o.d -o CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o -c /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setWheelVoltage.cpp
 
 CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp > CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setWheelVoltage.cpp > CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.i
 
 CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp -o CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setWheelVoltage.cpp -o CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.s
 
 CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o: CMakeFiles/wallclimbpackage.dir/flags.make
-CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o: /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setArmVoltage.cpp
+CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o: /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setArmVoltage.cpp
 CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o: CMakeFiles/wallclimbpackage.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o -MF CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o.d -o CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o -c /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setArmVoltage.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/build/wallclimbpackage/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o -MF CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o.d -o CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o -c /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setArmVoltage.cpp
 
 CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setArmVoltage.cpp > CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setArmVoltage.cpp > CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.i
 
 CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setArmVoltage.cpp -o CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setArmVoltage.cpp -o CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.s
 
 CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.o: CMakeFiles/wallclimbpackage.dir/flags.make
-CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.o: /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setImuData.cpp
+CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.o: /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setImuData.cpp
 CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.o: CMakeFiles/wallclimbpackage.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.o -MF CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.o.d -o CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.o -c /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setImuData.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/build/wallclimbpackage/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.o -MF CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.o.d -o CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.o -c /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setImuData.cpp
 
 CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setImuData.cpp > CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setImuData.cpp > CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.i
 
 CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setImuData.cpp -o CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setImuData.cpp -o CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.s
 
 CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o: CMakeFiles/wallclimbpackage.dir/flags.make
-CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o: /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setCamera.cpp
+CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o: /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setCamera.cpp
 CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o: CMakeFiles/wallclimbpackage.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o -MF CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o.d -o CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o -c /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setCamera.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/build/wallclimbpackage/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o -MF CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o.d -o CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o -c /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setCamera.cpp
 
 CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setCamera.cpp > CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setCamera.cpp > CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.i
 
 CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setCamera.cpp -o CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setCamera.cpp -o CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.s
 
 CMakeFiles/wallclimbpackage.dir/src/setCamera2.cpp.o: CMakeFiles/wallclimbpackage.dir/flags.make
-CMakeFiles/wallclimbpackage.dir/src/setCamera2.cpp.o: /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setCamera2.cpp
+CMakeFiles/wallclimbpackage.dir/src/setCamera2.cpp.o: /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setCamera2.cpp
 CMakeFiles/wallclimbpackage.dir/src/setCamera2.cpp.o: CMakeFiles/wallclimbpackage.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/wallclimbpackage.dir/src/setCamera2.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wallclimbpackage.dir/src/setCamera2.cpp.o -MF CMakeFiles/wallclimbpackage.dir/src/setCamera2.cpp.o.d -o CMakeFiles/wallclimbpackage.dir/src/setCamera2.cpp.o -c /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setCamera2.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/build/wallclimbpackage/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/wallclimbpackage.dir/src/setCamera2.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wallclimbpackage.dir/src/setCamera2.cpp.o -MF CMakeFiles/wallclimbpackage.dir/src/setCamera2.cpp.o.d -o CMakeFiles/wallclimbpackage.dir/src/setCamera2.cpp.o -c /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setCamera2.cpp
 
 CMakeFiles/wallclimbpackage.dir/src/setCamera2.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/wallclimbpackage.dir/src/setCamera2.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setCamera2.cpp > CMakeFiles/wallclimbpackage.dir/src/setCamera2.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setCamera2.cpp > CMakeFiles/wallclimbpackage.dir/src/setCamera2.cpp.i
 
 CMakeFiles/wallclimbpackage.dir/src/setCamera2.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/wallclimbpackage.dir/src/setCamera2.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setCamera2.cpp -o CMakeFiles/wallclimbpackage.dir/src/setCamera2.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setCamera2.cpp -o CMakeFiles/wallclimbpackage.dir/src/setCamera2.cpp.s
 
 CMakeFiles/wallclimbpackage.dir/src/setCamera3.cpp.o: CMakeFiles/wallclimbpackage.dir/flags.make
-CMakeFiles/wallclimbpackage.dir/src/setCamera3.cpp.o: /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setCamera3.cpp
+CMakeFiles/wallclimbpackage.dir/src/setCamera3.cpp.o: /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setCamera3.cpp
 CMakeFiles/wallclimbpackage.dir/src/setCamera3.cpp.o: CMakeFiles/wallclimbpackage.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/wallclimbpackage.dir/src/setCamera3.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wallclimbpackage.dir/src/setCamera3.cpp.o -MF CMakeFiles/wallclimbpackage.dir/src/setCamera3.cpp.o.d -o CMakeFiles/wallclimbpackage.dir/src/setCamera3.cpp.o -c /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setCamera3.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/build/wallclimbpackage/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/wallclimbpackage.dir/src/setCamera3.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wallclimbpackage.dir/src/setCamera3.cpp.o -MF CMakeFiles/wallclimbpackage.dir/src/setCamera3.cpp.o.d -o CMakeFiles/wallclimbpackage.dir/src/setCamera3.cpp.o -c /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setCamera3.cpp
 
 CMakeFiles/wallclimbpackage.dir/src/setCamera3.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/wallclimbpackage.dir/src/setCamera3.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setCamera3.cpp > CMakeFiles/wallclimbpackage.dir/src/setCamera3.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setCamera3.cpp > CMakeFiles/wallclimbpackage.dir/src/setCamera3.cpp.i
 
 CMakeFiles/wallclimbpackage.dir/src/setCamera3.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/wallclimbpackage.dir/src/setCamera3.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setCamera3.cpp -o CMakeFiles/wallclimbpackage.dir/src/setCamera3.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setCamera3.cpp -o CMakeFiles/wallclimbpackage.dir/src/setCamera3.cpp.s
 
 CMakeFiles/wallclimbpackage.dir/src/setWeighData.cpp.o: CMakeFiles/wallclimbpackage.dir/flags.make
-CMakeFiles/wallclimbpackage.dir/src/setWeighData.cpp.o: /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setWeighData.cpp
+CMakeFiles/wallclimbpackage.dir/src/setWeighData.cpp.o: /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setWeighData.cpp
 CMakeFiles/wallclimbpackage.dir/src/setWeighData.cpp.o: CMakeFiles/wallclimbpackage.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWeighData.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wallclimbpackage.dir/src/setWeighData.cpp.o -MF CMakeFiles/wallclimbpackage.dir/src/setWeighData.cpp.o.d -o CMakeFiles/wallclimbpackage.dir/src/setWeighData.cpp.o -c /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setWeighData.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/build/wallclimbpackage/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWeighData.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wallclimbpackage.dir/src/setWeighData.cpp.o -MF CMakeFiles/wallclimbpackage.dir/src/setWeighData.cpp.o.d -o CMakeFiles/wallclimbpackage.dir/src/setWeighData.cpp.o -c /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setWeighData.cpp
 
 CMakeFiles/wallclimbpackage.dir/src/setWeighData.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/wallclimbpackage.dir/src/setWeighData.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setWeighData.cpp > CMakeFiles/wallclimbpackage.dir/src/setWeighData.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setWeighData.cpp > CMakeFiles/wallclimbpackage.dir/src/setWeighData.cpp.i
 
 CMakeFiles/wallclimbpackage.dir/src/setWeighData.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/wallclimbpackage.dir/src/setWeighData.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setWeighData.cpp -o CMakeFiles/wallclimbpackage.dir/src/setWeighData.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setWeighData.cpp -o CMakeFiles/wallclimbpackage.dir/src/setWeighData.cpp.s
 
 CMakeFiles/wallclimbpackage.dir/src/setSpeedaData.cpp.o: CMakeFiles/wallclimbpackage.dir/flags.make
-CMakeFiles/wallclimbpackage.dir/src/setSpeedaData.cpp.o: /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setSpeedaData.cpp
+CMakeFiles/wallclimbpackage.dir/src/setSpeedaData.cpp.o: /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setSpeedaData.cpp
 CMakeFiles/wallclimbpackage.dir/src/setSpeedaData.cpp.o: CMakeFiles/wallclimbpackage.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/wallclimbpackage.dir/src/setSpeedaData.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wallclimbpackage.dir/src/setSpeedaData.cpp.o -MF CMakeFiles/wallclimbpackage.dir/src/setSpeedaData.cpp.o.d -o CMakeFiles/wallclimbpackage.dir/src/setSpeedaData.cpp.o -c /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setSpeedaData.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/build/wallclimbpackage/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/wallclimbpackage.dir/src/setSpeedaData.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wallclimbpackage.dir/src/setSpeedaData.cpp.o -MF CMakeFiles/wallclimbpackage.dir/src/setSpeedaData.cpp.o.d -o CMakeFiles/wallclimbpackage.dir/src/setSpeedaData.cpp.o -c /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setSpeedaData.cpp
 
 CMakeFiles/wallclimbpackage.dir/src/setSpeedaData.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/wallclimbpackage.dir/src/setSpeedaData.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setSpeedaData.cpp > CMakeFiles/wallclimbpackage.dir/src/setSpeedaData.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setSpeedaData.cpp > CMakeFiles/wallclimbpackage.dir/src/setSpeedaData.cpp.i
 
 CMakeFiles/wallclimbpackage.dir/src/setSpeedaData.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/wallclimbpackage.dir/src/setSpeedaData.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setSpeedaData.cpp -o CMakeFiles/wallclimbpackage.dir/src/setSpeedaData.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setSpeedaData.cpp -o CMakeFiles/wallclimbpackage.dir/src/setSpeedaData.cpp.s
 
 CMakeFiles/wallclimbpackage.dir/src/settem.cpp.o: CMakeFiles/wallclimbpackage.dir/flags.make
-CMakeFiles/wallclimbpackage.dir/src/settem.cpp.o: /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/settem.cpp
+CMakeFiles/wallclimbpackage.dir/src/settem.cpp.o: /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/settem.cpp
 CMakeFiles/wallclimbpackage.dir/src/settem.cpp.o: CMakeFiles/wallclimbpackage.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/wallclimbpackage.dir/src/settem.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wallclimbpackage.dir/src/settem.cpp.o -MF CMakeFiles/wallclimbpackage.dir/src/settem.cpp.o.d -o CMakeFiles/wallclimbpackage.dir/src/settem.cpp.o -c /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/settem.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/build/wallclimbpackage/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/wallclimbpackage.dir/src/settem.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wallclimbpackage.dir/src/settem.cpp.o -MF CMakeFiles/wallclimbpackage.dir/src/settem.cpp.o.d -o CMakeFiles/wallclimbpackage.dir/src/settem.cpp.o -c /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/settem.cpp
 
 CMakeFiles/wallclimbpackage.dir/src/settem.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/wallclimbpackage.dir/src/settem.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/settem.cpp > CMakeFiles/wallclimbpackage.dir/src/settem.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/settem.cpp > CMakeFiles/wallclimbpackage.dir/src/settem.cpp.i
 
 CMakeFiles/wallclimbpackage.dir/src/settem.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/wallclimbpackage.dir/src/settem.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/settem.cpp -o CMakeFiles/wallclimbpackage.dir/src/settem.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/settem.cpp -o CMakeFiles/wallclimbpackage.dir/src/settem.cpp.s
 
 # Object files for target wallclimbpackage
 wallclimbpackage_OBJECTS = \
@@ -423,7 +423,7 @@ wallclimbpackage: /usr/lib/x86_64-linux-gnu/libopencv_core.so.4.5.4d
 wallclimbpackage: /usr/lib/x86_64-linux-gnu/libQt5Gui.so.5.15.3
 wallclimbpackage: /usr/lib/x86_64-linux-gnu/libQt5Core.so.5.15.3
 wallclimbpackage: CMakeFiles/wallclimbpackage.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Linking CXX executable wallclimbpackage"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/build/wallclimbpackage/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Linking CXX executable wallclimbpackage"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/wallclimbpackage.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -435,6 +435,6 @@ CMakeFiles/wallclimbpackage.dir/clean:
 .PHONY : CMakeFiles/wallclimbpackage.dir/clean
 
 CMakeFiles/wallclimbpackage.dir/depend:
-	cd /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage/CMakeFiles/wallclimbpackage.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/build/wallclimbpackage && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/build/wallclimbpackage /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/build/wallclimbpackage /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/build/wallclimbpackage/CMakeFiles/wallclimbpackage.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/wallclimbpackage.dir/depend
 

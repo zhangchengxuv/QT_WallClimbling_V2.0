@@ -1,7 +1,7 @@
 CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o: \
- /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setArmVoltage.cpp \
+ /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setArmVoltage.cpp \
  /usr/include/stdc-predef.h \
- /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h \
+ /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/mainwindow.h \
  /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QMainWindow \
  /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qmainwindow.h \
  /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qtwidgetsglobal.h \

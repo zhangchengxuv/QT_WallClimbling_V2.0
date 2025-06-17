@@ -1,7 +1,7 @@
 CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o: \
- /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp \
+ /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/mainwindow.cpp \
  /usr/include/stdc-predef.h \
- /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h \
+ /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/mainwindow.h \
  /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QMainWindow \
  /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qmainwindow.h \
  /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qtwidgetsglobal.h \
@@ -897,7 +897,7 @@ CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o: \
  /usr/include/opencv4/opencv2/video/background_segm.hpp \
  /usr/include/x86_64-linux-gnu/qt5/QtGui/QImage \
  /usr/include/x86_64-linux-gnu/qt5/QtGui/qimage.h \
- /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/include/ui_mainwindow.h \
+ /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/build/wallclimbpackage/wallclimbpackage_autogen/include/ui_mainwindow.h \
  /usr/include/x86_64-linux-gnu/qt5/QtCore/QVariant \
  /usr/include/x86_64-linux-gnu/qt5/QtCore/qvariant.h \
  /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QApplication \

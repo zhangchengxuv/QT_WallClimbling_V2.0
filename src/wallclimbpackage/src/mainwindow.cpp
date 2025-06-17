@@ -68,6 +68,8 @@ MainWindow::MainWindow(QWidget *parent)
     connect(speedDataThread,&SpeedDataThread::speedEmitData4,this,&MainWindow::displayrt4data);
     // 温度反馈
     connect(temDataThread,&TemDataThread::tem_emit,this,&MainWindow::display_tem);
+    // 漆膜仪反馈
+     connect(temDataThread,&TemDataThread::thickness_emit,this,&MainWindow::display_thick);
     // camera1信号到一个槽函数
     connect(camera1DataThread,&Camera1DataThread::image_1Emit,this,&MainWindow::display_camera1,Qt::BlockingQueuedConnection);
     // camera2信号到一个槽函数
@@ -96,6 +98,15 @@ void MainWindow::display_tem(int tem)
     ui->tem_play->setReadOnly(true);
     ui->tem_play->setText(QString::number(tem));
 }
+
+void MainWindow::display_thick(int thick)
+{
+    ui->thick_play->setStyleSheet("QLineEdit {}");
+    ui->thick_play->setReadOnly(true);
+    ui->thick_play->setText(QString::number(thick));
+}
+
+
 
 void MainWindow::displayrt1data(float turespeed1)
 {

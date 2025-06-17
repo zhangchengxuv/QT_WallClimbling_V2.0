@@ -1,7 +1,7 @@
 CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o: \
- /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/setCamera.cpp \
+ /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/setCamera.cpp \
  /usr/include/stdc-predef.h \
- /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h \
+ /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/mainwindow.h \
  /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QMainWindow \
  /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qmainwindow.h \
  /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qtwidgetsglobal.h \

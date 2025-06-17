@@ -1,0 +1,4 @@
+/home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/mainwindow.cpp: In member function ‘void MainWindow::display_thick(int)’:
+/home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage/src/mainwindow.cpp:100:36: warning: unused parameter ‘thick’ [-Wunused-parameter]
+  100 | void MainWindow::display_thick(int thick)
+      |                                ~~~~^~~~~

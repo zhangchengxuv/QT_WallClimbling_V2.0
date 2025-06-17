@@ -22,8 +22,8 @@ QT_BEGIN_MOC_NAMESPACE
 QT_WARNING_PUSH
 QT_WARNING_DISABLE_DEPRECATED
 struct qt_meta_stringdata_MainWindow_t {
-    QByteArrayData data[44];
-    char stringdata0[680];
+    QByteArrayData data[46];
+    char stringdata0[700];
 };
 #define QT_MOC_LITERAL(idx, ofs, len) \
     Q_STATIC_BYTE_ARRAY_DATA_HEADER_INITIALIZER_WITH_OFFSET(len, \
@@ -67,15 +67,17 @@ QT_MOC_LITERAL(31, 456, 14), // "display_weigh2"
 QT_MOC_LITERAL(32, 471, 6), // "dis_w2"
 QT_MOC_LITERAL(33, 478, 11), // "display_tem"
 QT_MOC_LITERAL(34, 490, 3), // "tem"
-QT_MOC_LITERAL(35, 494, 21), // "on_pushButton_clicked"
-QT_MOC_LITERAL(36, 516, 23), // "on_pushButton_2_toggled"
-QT_MOC_LITERAL(37, 540, 7), // "checked"
-QT_MOC_LITERAL(38, 548, 21), // "on_downButton_clicked"
-QT_MOC_LITERAL(39, 570, 21), // "on_stopButton_clicked"
-QT_MOC_LITERAL(40, 592, 27), // "on_levelCalibration_toggled"
-QT_MOC_LITERAL(41, 620, 20), // "on_removeBu1_clicked"
-QT_MOC_LITERAL(42, 641, 20), // "on_removeBu2_clicked"
-QT_MOC_LITERAL(43, 662, 17) // "on_stopBu_clicked"
+QT_MOC_LITERAL(35, 494, 13), // "display_thick"
+QT_MOC_LITERAL(36, 508, 5), // "thick"
+QT_MOC_LITERAL(37, 514, 21), // "on_pushButton_clicked"
+QT_MOC_LITERAL(38, 536, 23), // "on_pushButton_2_toggled"
+QT_MOC_LITERAL(39, 560, 7), // "checked"
+QT_MOC_LITERAL(40, 568, 21), // "on_downButton_clicked"
+QT_MOC_LITERAL(41, 590, 21), // "on_stopButton_clicked"
+QT_MOC_LITERAL(42, 612, 27), // "on_levelCalibration_toggled"
+QT_MOC_LITERAL(43, 640, 20), // "on_removeBu1_clicked"
+QT_MOC_LITERAL(44, 661, 20), // "on_removeBu2_clicked"
+QT_MOC_LITERAL(45, 682, 17) // "on_stopBu_clicked"
 
     },
     "MainWindow\0on_speedSlider_valueChanged\0"
@@ -91,9 +93,10 @@ QT_MOC_LITERAL(43, 662, 17) // "on_stopBu_clicked"
     "cv::Mat\0img1\0display_camera2\0"
     "display_camera3\0display_weigh1\0dis_w1\0"
     "display_weigh2\0dis_w2\0display_tem\0tem\0"
-    "on_pushButton_clicked\0on_pushButton_2_toggled\0"
-    "checked\0on_downButton_clicked\0"
-    "on_stopButton_clicked\0on_levelCalibration_toggled\0"
+    "display_thick\0thick\0on_pushButton_clicked\0"
+    "on_pushButton_2_toggled\0checked\0"
+    "on_downButton_clicked\0on_stopButton_clicked\0"
+    "on_levelCalibration_toggled\0"
     "on_removeBu1_clicked\0on_removeBu2_clicked\0"
     "on_stopBu_clicked"
 };
@@ -105,7 +108,7 @@ static const uint qt_meta_data_MainWindow[] = {
        8,       // revision
        0,       // classname
        0,    0, // classinfo
-      28,   14, // methods
+      29,   14, // methods
        0,    0, // properties
        0,    0, // enums/sets
        0,    0, // constructors
@@ -113,34 +116,35 @@ static const uint qt_meta_data_MainWindow[] = {
        0,       // signalCount
 
  // slots: name, argc, parameters, tag, flags
-       1,    1,  154,    2, 0x08 /* Private */,
-       4,    0,  157,    2, 0x08 /* Private */,
-       5,    1,  158,    2, 0x08 /* Private */,
-       6,    0,  161,    2, 0x08 /* Private */,
-       7,    0,  162,    2, 0x08 /* Private */,
-       8,    0,  163,    2, 0x08 /* Private */,
-       9,    0,  164,    2, 0x08 /* Private */,
-      10,    0,  165,    2, 0x08 /* Private */,
-      11,    0,  166,    2, 0x08 /* Private */,
-      12,    3,  167,    2, 0x08 /* Private */,
-      16,    1,  174,    2, 0x08 /* Private */,
-      18,    1,  177,    2, 0x08 /* Private */,
-      20,    1,  180,    2, 0x08 /* Private */,
-      22,    1,  183,    2, 0x08 /* Private */,
-      24,    1,  186,    2, 0x08 /* Private */,
-      27,    1,  189,    2, 0x08 /* Private */,
-      28,    1,  192,    2, 0x08 /* Private */,
-      29,    1,  195,    2, 0x08 /* Private */,
-      31,    1,  198,    2, 0x08 /* Private */,
-      33,    1,  201,    2, 0x08 /* Private */,
-      35,    0,  204,    2, 0x08 /* Private */,
-      36,    1,  205,    2, 0x08 /* Private */,
-      38,    0,  208,    2, 0x08 /* Private */,
-      39,    0,  209,    2, 0x08 /* Private */,
-      40,    1,  210,    2, 0x08 /* Private */,
-      41,    0,  213,    2, 0x08 /* Private */,
-      42,    0,  214,    2, 0x08 /* Private */,
-      43,    0,  215,    2, 0x08 /* Private */,
+       1,    1,  159,    2, 0x08 /* Private */,
+       4,    0,  162,    2, 0x08 /* Private */,
+       5,    1,  163,    2, 0x08 /* Private */,
+       6,    0,  166,    2, 0x08 /* Private */,
+       7,    0,  167,    2, 0x08 /* Private */,
+       8,    0,  168,    2, 0x08 /* Private */,
+       9,    0,  169,    2, 0x08 /* Private */,
+      10,    0,  170,    2, 0x08 /* Private */,
+      11,    0,  171,    2, 0x08 /* Private */,
+      12,    3,  172,    2, 0x08 /* Private */,
+      16,    1,  179,    2, 0x08 /* Private */,
+      18,    1,  182,    2, 0x08 /* Private */,
+      20,    1,  185,    2, 0x08 /* Private */,
+      22,    1,  188,    2, 0x08 /* Private */,
+      24,    1,  191,    2, 0x08 /* Private */,
+      27,    1,  194,    2, 0x08 /* Private */,
+      28,    1,  197,    2, 0x08 /* Private */,
+      29,    1,  200,    2, 0x08 /* Private */,
+      31,    1,  203,    2, 0x08 /* Private */,
+      33,    1,  206,    2, 0x08 /* Private */,
+      35,    1,  209,    2, 0x08 /* Private */,
+      37,    0,  212,    2, 0x08 /* Private */,
+      38,    1,  213,    2, 0x08 /* Private */,
+      40,    0,  216,    2, 0x08 /* Private */,
+      41,    0,  217,    2, 0x08 /* Private */,
+      42,    1,  218,    2, 0x08 /* Private */,
+      43,    0,  221,    2, 0x08 /* Private */,
+      44,    0,  222,    2, 0x08 /* Private */,
+      45,    0,  223,    2, 0x08 /* Private */,
 
  // slots: parameters
     QMetaType::Void, QMetaType::Int,    3,
@@ -163,11 +167,12 @@ static const uint qt_meta_data_MainWindow[] = {
     QMetaType::Void, QMetaType::Float,   30,
     QMetaType::Void, QMetaType::Float,   32,
     QMetaType::Void, QMetaType::Int,   34,
+    QMetaType::Void, QMetaType::Int,   36,
     QMetaType::Void,
-    QMetaType::Void, QMetaType::Bool,   37,
+    QMetaType::Void, QMetaType::Bool,   39,
     QMetaType::Void,
     QMetaType::Void,
-    QMetaType::Void, QMetaType::Bool,   37,
+    QMetaType::Void, QMetaType::Bool,   39,
     QMetaType::Void,
     QMetaType::Void,
     QMetaType::Void,
@@ -201,14 +206,15 @@ void MainWindow::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, 
         case 17: _t->display_weigh1((*reinterpret_cast< float(*)>(_a[1]))); break;
         case 18: _t->display_weigh2((*reinterpret_cast< float(*)>(_a[1]))); break;
         case 19: _t->display_tem((*reinterpret_cast< int(*)>(_a[1]))); break;
-        case 20: _t->on_pushButton_clicked(); break;
-        case 21: _t->on_pushButton_2_toggled((*reinterpret_cast< bool(*)>(_a[1]))); break;
-        case 22: _t->on_downButton_clicked(); break;
-        case 23: _t->on_stopButton_clicked(); break;
-        case 24: _t->on_levelCalibration_toggled((*reinterpret_cast< bool(*)>(_a[1]))); break;
-        case 25: _t->on_removeBu1_clicked(); break;
-        case 26: _t->on_removeBu2_clicked(); break;
-        case 27: _t->on_stopBu_clicked(); break;
+        case 20: _t->display_thick((*reinterpret_cast< int(*)>(_a[1]))); break;
+        case 21: _t->on_pushButton_clicked(); break;
+        case 22: _t->on_pushButton_2_toggled((*reinterpret_cast< bool(*)>(_a[1]))); break;
+        case 23: _t->on_downButton_clicked(); break;
+        case 24: _t->on_stopButton_clicked(); break;
+        case 25: _t->on_levelCalibration_toggled((*reinterpret_cast< bool(*)>(_a[1]))); break;
+        case 26: _t->on_removeBu1_clicked(); break;
+        case 27: _t->on_removeBu2_clicked(); break;
+        case 28: _t->on_stopBu_clicked(); break;
         default: ;
         }
     }
@@ -243,13 +249,13 @@ int MainWindow::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 28)
+        if (_id < 29)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 28;
+        _id -= 29;
     } else if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 28)
+        if (_id < 29)
             *reinterpret_cast<int*>(_a[0]) = -1;
-        _id -= 28;
+        _id -= 29;
     }
     return _id;
 }
@@ -877,8 +883,8 @@ void WeighDataThread::weigh2_emit(float _t1)
     QMetaObject::activate(this, &staticMetaObject, 1, _a);
 }
 struct qt_meta_stringdata_TemDataThread_t {
-    QByteArrayData data[4];
-    char stringdata0[33];
+    QByteArrayData data[8];
+    char stringdata0[93];
 };
 #define QT_MOC_LITERAL(idx, ofs, len) \
     Q_STATIC_BYTE_ARRAY_DATA_HEADER_INITIALIZER_WITH_OFFSET(len, \
@@ -890,10 +896,16 @@ static const qt_meta_stringdata_TemDataThread_t qt_meta_stringdata_TemDataThread
 QT_MOC_LITERAL(0, 0, 13), // "TemDataThread"
 QT_MOC_LITERAL(1, 14, 8), // "tem_emit"
 QT_MOC_LITERAL(2, 23, 0), // ""
-QT_MOC_LITERAL(3, 24, 8) // "tem_data"
+QT_MOC_LITERAL(3, 24, 8), // "tem_data"
+QT_MOC_LITERAL(4, 33, 14), // "thickness_emit"
+QT_MOC_LITERAL(5, 48, 14), // "thickness_data"
+QT_MOC_LITERAL(6, 63, 14), // "roughness_emit"
+QT_MOC_LITERAL(7, 78, 14) // "roughness_data"
 
     },
-    "TemDataThread\0tem_emit\0\0tem_data"
+    "TemDataThread\0tem_emit\0\0tem_data\0"
+    "thickness_emit\0thickness_data\0"
+    "roughness_emit\0roughness_data"
 };
 #undef QT_MOC_LITERAL
 
@@ -903,18 +915,22 @@ static const uint qt_meta_data_TemDataThread[] = {
        8,       // revision
        0,       // classname
        0,    0, // classinfo
-       1,   14, // methods
+       3,   14, // methods
        0,    0, // properties
        0,    0, // enums/sets
        0,    0, // constructors
        0,       // flags
-       1,       // signalCount
+       3,       // signalCount
 
  // signals: name, argc, parameters, tag, flags
-       1,    1,   19,    2, 0x06 /* Public */,
+       1,    1,   29,    2, 0x06 /* Public */,
+       4,    1,   32,    2, 0x06 /* Public */,
+       6,    1,   35,    2, 0x06 /* Public */,
 
  // signals: parameters
     QMetaType::Void, QMetaType::Int,    3,
+    QMetaType::Void, QMetaType::Int,    5,
+    QMetaType::Void, QMetaType::Int,    7,
 
        0        // eod
 };
@@ -926,6 +942,8 @@ void TemDataThread::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _i
         (void)_t;
         switch (_id) {
         case 0: _t->tem_emit((*reinterpret_cast< int(*)>(_a[1]))); break;
+        case 1: _t->thickness_emit((*reinterpret_cast< int(*)>(_a[1]))); break;
+        case 2: _t->roughness_emit((*reinterpret_cast< int(*)>(_a[1]))); break;
         default: ;
         }
     } else if (_c == QMetaObject::IndexOfMethod) {
@@ -934,6 +952,20 @@ void TemDataThread::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _i
             using _t = void (TemDataThread::*)(int );
             if (*reinterpret_cast<_t *>(_a[1]) == static_cast<_t>(&TemDataThread::tem_emit)) {
                 *result = 0;
+                return;
+            }
+        }
+        {
+            using _t = void (TemDataThread::*)(int );
+            if (*reinterpret_cast<_t *>(_a[1]) == static_cast<_t>(&TemDataThread::thickness_emit)) {
+                *result = 1;
+                return;
+            }
+        }
+        {
+            using _t = void (TemDataThread::*)(int );
+            if (*reinterpret_cast<_t *>(_a[1]) == static_cast<_t>(&TemDataThread::roughness_emit)) {
+                *result = 2;
                 return;
             }
         }
@@ -969,13 +1001,13 @@ int TemDataThread::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 1)
+        if (_id < 3)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 1;
+        _id -= 3;
     } else if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 1)
+        if (_id < 3)
             *reinterpret_cast<int*>(_a[0]) = -1;
-        _id -= 1;
+        _id -= 3;
     }
     return _id;
 }
@@ -985,6 +1017,20 @@ void TemDataThread::tem_emit(int _t1)
 {
     void *_a[] = { nullptr, const_cast<void*>(reinterpret_cast<const void*>(std::addressof(_t1))) };
     QMetaObject::activate(this, &staticMetaObject, 0, _a);
+}
+
+// SIGNAL 1
+void TemDataThread::thickness_emit(int _t1)
+{
+    void *_a[] = { nullptr, const_cast<void*>(reinterpret_cast<const void*>(std::addressof(_t1))) };
+    QMetaObject::activate(this, &staticMetaObject, 1, _a);
+}
+
+// SIGNAL 2
+void TemDataThread::roughness_emit(int _t1)
+{
+    void *_a[] = { nullptr, const_cast<void*>(reinterpret_cast<const void*>(std::addressof(_t1))) };
+    QMetaObject::activate(this, &staticMetaObject, 2, _a);
 }
 struct qt_meta_stringdata_Camera1DataThread_t {
     QByteArrayData data[4];

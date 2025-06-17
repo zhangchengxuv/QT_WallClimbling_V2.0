@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage
+CMAKE_SOURCE_DIR = /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage
+CMAKE_BINARY_DIR = /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/build/wallclimbpackage
 
 # Utility rule file for uninstall.
 
@@ -78,6 +78,6 @@ CMakeFiles/uninstall.dir/clean:
 .PHONY : CMakeFiles/uninstall.dir/clean
 
 CMakeFiles/uninstall.dir/depend:
-	cd /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/src/wallclimbpackage /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage /home/zhangchenxu/Documents/00_Project/QT_WallClimbling/build/wallclimbpackage/CMakeFiles/uninstall.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/build/wallclimbpackage && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/src/wallclimbpackage /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/build/wallclimbpackage /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/build/wallclimbpackage /home/zhangchenxu/Documents/00_Project/QT_WallClimbling_V2.0/build/wallclimbpackage/CMakeFiles/uninstall.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/uninstall.dir/depend
 
