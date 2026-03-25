@@ -323,7 +323,7 @@ public:
         label_28->setGeometry(QRect(20, 10, 91, 21));
         frame_12 = new QFrame(centralwidget);
         frame_12->setObjectName(QString::fromUtf8("frame_12"));
-        frame_12->setGeometry(QRect(1560, 530, 391, 411));
+        frame_12->setGeometry(QRect(1540, 530, 391, 411));
         frame_12->setFrameShape(QFrame::Shape::StyledPanel);
         frame_12->setFrameShadow(QFrame::Shadow::Raised);
         frame_10 = new QFrame(frame_12);

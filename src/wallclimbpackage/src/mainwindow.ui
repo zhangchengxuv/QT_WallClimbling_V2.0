@@ -606,7 +606,7 @@
    <widget class="QFrame" name="frame_12">
     <property name="geometry">
      <rect>
-      <x>1560</x>
+      <x>1540</x>
       <y>530</y>
       <width>391</width>
       <height>411</height>
